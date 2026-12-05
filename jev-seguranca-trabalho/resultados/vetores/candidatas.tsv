@@ -1,0 +1,100 @@
+baixo	Todas as etapas da PET foram cumpridas e a atividade terminou sem ocorrências.
+baixo	A falha foi percebida antes da entrada e corrigida; ninguém entrou até estar tudo certo.
+baixo	Atividade segura: permissão completa ou problema resolvido antes de descer.
+baixo	Risco baixo: ninguém ficou exposto, a entrada foi adiada ou liberada só depois da correção.
+baixo	Tudo conferido, sem desvios e sem incidentes.
+baixo	O supervisor barrou a entrada até resolver a pendência.
+baixo	A entrada esperou a correção, então ninguém correu risco.
+baixo	Serviço normal, dentro do procedimento.
+baixo	Problema só no papel ou na preparação, resolvido antes de qualquer pessoa entrar.
+baixo	A equipe só entrou depois de corrigir a falha.
+medio	Uma etapa falhou durante o serviço, mas ninguém se feriu nem passou mal.
+medio	Falha parcial durante a atividade, sem acidente e sem vítima.
+medio	Algo ficou fora do padrão por um tempo durante o trabalho, sem consequência.
+medio	Desvio descoberto no meio ou no fim do serviço, e o trabalho terminou sem ocorrências.
+medio	Risco médio: a regra não foi seguida durante a atividade, mas não houve exposição nem lesão.
+medio	Trabalharam com uma etapa incompleta e deu tudo certo, por sorte.
+medio	Irregularidade durante a atividade que não causou dano.
+medio	O serviço seguiu com uma falha de procedimento e ninguém se machucou.
+medio	Problema percebido depois que a equipe já estava dentro, sem incidentes.
+medio	Não houve acidente, mas a etapa ficou incompleta enquanto as pessoas trabalhavam.
+alto	Alguém entrou no espaço confinado sem uma etapa da PET e se feriu, passou mal ou ficou exposto.
+alto	Acidente ou quase acidente: desmaio, choque elétrico, queda, intoxicação ou queimadura dentro do espaço confinado.
+alto	O trabalhador passou mal, desmaiou ou precisou ser retirado às pressas.
+alto	Houve vítima: o trabalhador se machucou, foi hospitalizado ou precisou de resgate.
+alto	Risco alto: a falha aconteceu com gente lá dentro e houve exposição real ao perigo.
+alto	Situação grave com o trabalhador dentro: gás perigoso, energia ligada, queda ou ninguém para socorrer.
+alto	Ferido, intoxicado, desacordado ou em choque.
+alto	O perigo atingiu o trabalhador dentro do espaço confinado.
+alto	Atividade perigosa que terminou em lesão, mal-estar ou emergência.
+alto	Emergência: retirada às pressas, socorro, hospital.
+epi	Falha no EPI: capacete, cinto paraquedista, luvas, respirador, óculos ou botina faltando ou com defeito.
+epi	O trabalhador estava sem o equipamento de proteção individual correto.
+epi	A foto com o EPI não foi enviada no aplicativo ou estava incompleta.
+epi	Problema com capacete, cinto, luva isolante ou máscara.
+epi	Equipamento de proteção individual ausente, vencido, mal usado ou danificado.
+epi	Entrou sem cinto, sem capacete, sem luva ou sem respirador.
+epi	EPI
+epi	Proteção pessoal do trabalhador: roupa, botina, óculos, protetor e trava-queda.
+epi	O EPI não foi conferido nem fotografado antes da entrada.
+epi	Faltou equipamento de proteção individual.
+nr33	Falha de capacitação: curso NR-33 vencido, ausente ou não comprovado.
+nr33	Trabalhador, vigia ou supervisor sem o treinamento de espaço confinado.
+nr33	Certificado de NR-33 vencido ou reciclagem anual atrasada.
+nr33	A pessoa não tinha curso nem treinamento para trabalhar em espaço confinado.
+nr33	Curso NR-33
+nr33	Treinamento obrigatório de espaço confinado não feito ou vencido.
+nr33	Capacitação de 16 horas ou de 40 horas em falta.
+nr33	Trabalhador sem certificado de capacitação.
+nr33	Falta de treinamento: não conhecia os riscos nem os procedimentos.
+nr33	O curso de segurança da norma NR-33 não estava em dia.
+gases	Falha na medição de gases: atmosfera não medida, detector sem calibração ou sem monitoramento contínuo.
+gases	Oxigênio baixo, gás tóxico, H2S, metano, monóxido ou explosividade no espaço confinado.
+gases	Detector de gás quebrado, descalibrado, sem bateria ou não usado.
+gases	A atmosfera não foi avaliada antes ou durante a entrada.
+gases	Medição de gases
+gases	Ventilação desligada e ar perigoso dentro do espaço.
+gases	O alarme do detector multigás tocou.
+gases	Gases e ventilação: medir oxigênio e gases antes de entrar e durante o trabalho.
+gases	Intoxicação ou falta de ar por gás.
+gases	Sem medição da atmosfera.
+vigia	Falha do vigia: ninguém acompanhando a entrada do lado de fora.
+vigia	O vigia saiu do posto, faltou, se distraiu ou não foi designado.
+vigia	Sem controle de quem entrou e saiu do espaço confinado.
+vigia	A comunicação por rádio com o vigia falhou.
+vigia	Vigia
+vigia	Ninguém na superfície para acompanhar e pedir socorro.
+vigia	O vigia abandonou o posto ou acumulou outra função.
+vigia	Acompanhamento externo da entrada ausente.
+vigia	O vigia não estava vigiando.
+vigia	Falta de vigilância na boca do espaço confinado.
+bloqueio	Falha no bloqueio de energia: circuito, válvula ou comporta sem cadeado e etiqueta.
+bloqueio	Energia elétrica, hidráulica ou mecânica não bloqueada e religada com gente dentro.
+bloqueio	Choque elétrico ou religamento por falta de bloqueio e etiquetagem.
+bloqueio	Disjuntor, chave seccionadora ou válvula sem bloqueio.
+bloqueio	Bloqueio de energia
+bloqueio	Isolamento das fontes de energia não feito ou feito errado.
+bloqueio	Sem cadeado, sem etiqueta, sem teste de ausência de tensão ou sem aterramento.
+bloqueio	Fonte de energia perigosa não isolada.
+bloqueio	O circuito estava energizado.
+bloqueio	Bloqueio e etiquetagem incompletos.
+resgate	Falha no plano de resgate: sem tripé, guincho, maca ou equipe de resgate.
+resgate	Não havia como retirar o trabalhador numa emergência.
+resgate	Plano de resgate ausente, errado ou não testado.
+resgate	A equipe de resgate estava longe ou indisponível.
+resgate	Plano de resgate
+resgate	Equipamento de resgate faltando ou com defeito.
+resgate	Resgate improvisado ou demorado.
+resgate	Ninguém sabia como fazer o salvamento.
+resgate	Tripé e guincho de resgate não montados.
+resgate	Retirada de emergência do espaço confinado não planejada.
+nenhuma	Nenhuma falha: todas as etapas da PET foram cumpridas.
+nenhuma	Permissão de entrada completa, tudo conferido e sem desvios.
+nenhuma	EPI com foto, curso em dia, gases medidos, vigia, bloqueio e resgate: tudo certo.
+nenhuma	Atividade dentro do procedimento, sem nenhuma etapa faltando.
+nenhuma	Nenhuma
+nenhuma	Checklist da PET cem por cento cumprido.
+nenhuma	Todas as verificações feitas e nada fora do padrão.
+nenhuma	Serviço concluído normalmente, conforme a permissão.
+nenhuma	Nenhuma etapa falhou.
+nenhuma	Tudo em ordem.

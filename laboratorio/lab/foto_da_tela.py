@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Salva a tela (VGA) de uma VM QEMU em PNG, pelo monitor.
 
-Uso: foto_da_tela.py /tmp/rex.mon telas/rex.png
+Uso: foto_da_tela.py /tmp/worker1.mon telas/worker1.png
 """
 import os
 import socket

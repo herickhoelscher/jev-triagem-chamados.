@@ -1,0 +1,30 @@
+# Caso 12 - O mesmo programa vira uma API HTTP com maned-serve.
+# A camada neural roda no worker2; quem chama a API não sabe que existe um worker.
+# Os in:: abaixo são padrões: o pedido pode substituir qualquer um deles.
+#   . ~/.config/maned/bark.env && maned-serve 12_api_camada_worker2.mnd --port 8080
+#   curl -s localhost:8080/health
+#   curl -s -X POST localhost:8080/run.json -d '{"x": [[1,1],[2,0]]}'
+
+mnd::quantmax=1000;
+mnd::quantmin=-1000;
+mnd::quantres=0;
+
+in::x    = [[2,0],[0,2]];
+in::w    = [[3,4],[5,6]];
+in::bias = [[0,0],[0,-100]];
+
+device::worker2 {
+    host = "10.0.0.22";
+    port = 4780;
+    user = "maned";
+    pass = env("MANED_WORKER2_PASS");
+}
+
+calc::lambda_flow camada(x, w, bias) @device(worker2) {
+    x w matmul          p =
+    p bias elemwise_add s =
+    s relu              resultado =
+} return resultado;
+
+# O out:: define a resposta. Com maned-run ele grava o arquivo; com maned-serve vira o corpo da resposta.
+out::resultado = csv("resultado.csv");

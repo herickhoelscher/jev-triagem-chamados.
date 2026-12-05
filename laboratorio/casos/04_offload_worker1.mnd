@@ -1,0 +1,21 @@
+# Caso 04 - Offload mínimo: a multiplicação de matrizes roda na máquina Bark "worker1".
+# A senha vem do ambiente (env), nunca do arquivo.
+#   . ~/.config/maned/bark.env && maned-run 04_offload_worker1.mnd --verify
+
+mnd::quantmax=1000;
+mnd::quantmin=-1000;
+mnd::quantres=0;
+
+in::a = [[1,2],[3,4]];
+in::b = [[5,6],[7,8]];
+
+device::worker1 {
+    host = "10.0.0.21";
+    port = 4780;
+    user = "maned";
+    pass = env("MANED_WORKER1_PASS");
+}
+
+calc::lambda_flow multiplica(a, b) @device(worker1) {
+    a b matmul resultado =
+} return resultado;

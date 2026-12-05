@@ -6,7 +6,7 @@
 #   pacotes     (root)     qemu, dnsmasq e o resto pelo apt
 #   usuario     (usuario)  toolchain Maned 0.4.3 em ~/.local/bin, copia do laboratorio para
 #                          ~/maned-lang-docs, imagens dos workers e senhas em ~/.config/maned/bark.env
-#   subir       (root)     sobe rex, bob e xlm (TELA=1 abre uma janela por worker)
+#   subir       (root)     sobe worker1, worker2 e xlm (TELA=1 abre uma janela por worker)
 #   rodar       (usuario)  roda os 13 casos e copia as saidas para laboratorio\saidas_pc no Windows
 #   fotos       (root)     salva a tela de cada worker em laboratorio\saidas_pc\telas
 #   apresentar  (usuario)  modo apresentacao, caso a caso
@@ -80,19 +80,21 @@ usuario() {
   )
   if [ -f "$HOME/.config/maned/bark.env" ]; then
     echo "senhas: ja existe ~/.config/maned/bark.env"
+    # nomes antigos das VMs (rex e bob): so o nome da variavel muda, a senha fica
+    sed -i -E 's/^(export )?MANED_REX_PASS=/\1MANED_WORKER1_PASS=/; s/^(export )?MANED_BOB_PASS=/\1MANED_WORKER2_PASS=/' "$HOME/.config/maned/bark.env"
   else
     mkdir -p "$HOME/.config/maned"
     ( umask 077
       { echo "# Senhas dos workers Bark do laboratorio (criadas pelo instalar_wsl.sh)."
-        echo "export MANED_REX_PASS=$(openssl rand -hex 8)"
-        echo "export MANED_BOB_PASS=$(openssl rand -hex 8)"
+        echo "export MANED_WORKER1_PASS=$(openssl rand -hex 8)"
+        echo "export MANED_WORKER2_PASS=$(openssl rand -hex 8)"
       } > "$HOME/.config/maned/bark.env" )
     echo "senhas: criado ~/.config/maned/bark.env (permissao 600)"
   fi
 }
 
 subir() {
-  echo "== [4/5] Subindo rex, bob e xlm"
+  echo "== [4/5] Subindo worker1, worker2 e xlm"
   cd "$LAB"
   BARK_ENV="$CASA/.config/maned/bark.env" XLM=1 TELA="${TELA:-0}" bash lab/subir_lab.sh
 }
@@ -107,7 +109,7 @@ rodar() {
 
 fotos() {
   mkdir -p "$VOLTA/telas" "$VOLTA/saidas"
-  for m in rex bob xlm; do
+  for m in worker1 worker2 xlm; do
     python3 "$LAB/lab/foto_da_tela.py" /tmp/$m.mon "$VOLTA/telas/$m.png" >/dev/null 2>&1 || true
     cp "$LAB/lab/estado/$m-serial.log" "$VOLTA/saidas/log_$m.txt" 2>/dev/null || true
   done

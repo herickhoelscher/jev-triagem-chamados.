@@ -1,0 +1,3 @@
+relato: Sem medição de gases, o técnico desceu na câmara subterrânea e passou mal com o cheiro forte.
+risco: alto  (p 823‰, tier auto, via memory:auto, 79 ms)
+etapa: gases  (p 768‰, tier auto, via memory:auto, 5 ms)

@@ -7,4 +7,5 @@ for f in "$ESTADO"/*.pid; do
   kill "$(cat "$f")" 2>/dev/null && echo "parou: $(basename "$f" .pid)"
   rm -f "$f"
 done
-rm -f /tmp/rex.mon /tmp/bob.mon /tmp/xlm.mon /tmp/rex.ser /tmp/bob.ser /tmp/xlm.ser
+# rex e bob: os nomes antigos de worker1 e worker2 (VMs ligadas antes da troca de nome)
+rm -f /tmp/{worker1,worker2,xlm,rex,bob}.{mon,ser}

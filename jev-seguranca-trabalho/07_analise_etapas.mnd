@@ -1,0 +1,145 @@
+# 07_analise_etapas.mnd -- qual etapa da PET mais evita acidente, a partir do historico de atividades
+#
+#   maned-run 07_analise_etapas.mnd        (le dados/atividades.csv; o log impresso e o relatorio)
+#
+# dados/atividades.csv tem uma linha por atividade em espaco confinado (FICTICIA, gerada por
+# ferramentas/gera_atividades.py) e uma linha de cabecalho com os nomes das colunas:
+#    epi nr33 gases vigia bloqueio resgate   1 = a etapa foi cumprida, 0 = falhou
+#    acidente                                1 = houve acidente ou mal-estar
+#    grave                                   1 = o acidente foi grave
+# csv(...) com os nomes escolhe as colunas pelo cabecalho, na ordem pedida.
+#
+# Cada conta e uma soma de mascaras 0/1 feita com matmul, como no 05_eval.mnd: a linha de uns [1,N]
+# vezes uma mascara [N,k] conta as atividades de cada coluna, e x1000 / total vira permil.
+#
+# Flow 'etapas', [1,6] por etapa, na ordem epi nr33 gases vigia bloqueio resgate:
+#   sem, com            atividades em que a etapa falhou / foi cumprida
+#   taxa_sem, taxa_com  acidentes por mil atividades sem / com a etapa
+#   diferenca           taxa_sem - taxa_com: quantos acidentes a mais por mil quando a etapa falha
+#   risco_rel           taxa_sem / taxa_com, x100 (250 = 2,5 vezes mais acidentes)
+#   posicao             1 = a etapa de maior diferenca, a que mais evita acidente
+#   grave_sem, grave_com  dos acidentes sem / com a etapa, quantos por mil foram graves
+#   dif_grave, pos_grave  a diferenca e a posicao: a etapa que mais evita que o acidente seja grave
+#   so_ela_n, so_ela_taxa  atividades em que SO essa etapa falhou e a taxa de acidente nelas: separa
+#                          o efeito da etapa do de outras que costumam falhar junto
+# Flow 'risco', a tabela de risco:
+#   n, n_acidentes, n_graves                                [1,1]
+#   seguras_n, seguras_taxa, inseguras_n, inseguras_taxa   [1,1] todas as etapas cumpridas ou nao
+#   faltando_n, faltando_taxa, faltando_grave              [1,4] por numero de etapas que falharam:
+#                                                          0, 1, 2, 3 ou mais
+mnd::quantmax = 2147483;
+mnd::quantmin = -2147483;
+mnd::quantres = 3;
+
+in::S = csv("dados/atividades.csv", "epi,nr33,gases,vigia,bloqueio,resgate");   # [N,6] x1000
+in::A = csv("dados/atividades.csv", "acidente");                                # [N,1]
+in::G = csv("dados/atividades.csv", "grave");                                   # [N,1]
+in::r4 = 4 range;
+
+# posicao(d [1,K]) -> [1,K]: 1 para o maior valor, 2 para o seguinte... (empates dividem a posicao)
+calc::lambda_flow posicao(d) {
+    d 0 scalar_mul 1 add o =
+    o transpose ocol =
+    d transpose dc =
+    dc o matmul eu =                          # [K,K] eu[i,j] = d[i]
+    ocol d matmul outro =                       # [K,K] outro[i,j] = d[j]
+    outro eu > maior =                        # 1 onde d[j] > d[i]
+    maior ocol matmul quantos =                 # [K,1] quantas etapas tem valor maior
+    quantos transpose q =
+    q 1 add pos =
+} return pos;
+
+# taxa(eventos [1,K], total [1,K]) -> permil (0 quando o total e 0)
+calc::lambda_flow taxa(ev, tot) {
+    ev 1000 scalar_mul ev1000 =
+    ev1000 tot div t =
+} return t;
+
+calc::lambda_flow etapas(S, A, G) {
+    S 1000 div X =                            # [N,6] 1 = cumprida
+    A 1000 div a =                            # [N,1]
+    G 1000 div g =
+    X -1 scalar_mul mx =
+    mx 1 add F =                              # [N,6] 1 = falhou
+    a 0 scalar_mul 1 add o =                  # [N,1] uns
+    o transpose uns =                         # [1,N]
+    a transpose at =
+    g transpose gt =
+
+    uns F matmul sem =                        # [1,6]
+    uns X matmul com =
+    at F matmul acid_sem =
+    at X matmul acid_com =
+    acid_sem sem taxa taxa_sem =
+    acid_com com taxa taxa_com =
+    taxa_sem taxa_com sub diferenca =
+    taxa_sem 100 scalar_mul ts100 =
+    ts100 taxa_com div risco_rel =
+    diferenca posicao pos =
+
+    gt F matmul gr_sem =
+    gt X matmul gr_com =
+    gr_sem acid_sem taxa grave_sem =          # dos acidentes, quantos por mil foram graves
+    gr_com acid_com taxa grave_com =
+    grave_sem grave_com sub dif_grave =
+    dif_grave posicao pos_grave =
+
+    # atividades em que so essa etapa falhou
+    sem 0 scalar_mul z6 =                     # [1,6] zeros
+    z6 1 add um6 =                            # [1,6] uns
+    um6 transpose um6c =                      # [6,1]
+    F um6c matmul faltam =                    # [N,1] quantas etapas falharam na atividade
+    faltam 1 == so1 =                         # [N,1] falhou exatamente uma
+    so1 um6 matmul so1b =                     # [N,6]
+    F so1b mul Fo =                           # [N,6] 1 = so essa falhou
+    uns Fo matmul so_ela_n =
+    at Fo matmul so_acid =
+    so_acid so_ela_n taxa so_ela_taxa =
+} return sem, com, taxa_sem, taxa_com, diferenca, risco_rel, pos, grave_sem, grave_com, dif_grave, pos_grave, so_ela_n, so_ela_taxa;
+
+calc::lambda_flow risco(S, A, G, r4) {
+    S 1000 div X =
+    A 1000 div a =
+    G 1000 div g =
+    X -1 scalar_mul mx =
+    mx 1 add F =
+    a 0 scalar_mul 1 add o =
+    o transpose uns =
+    a transpose at =
+    g transpose gt =
+    uns o matmul n =                          # [1,1]
+    uns a matmul n_acidentes =
+    uns g matmul n_graves =
+
+    X 0 scalar_mul zx =
+    uns zx matmul z6 =                        # [1,6] zeros
+    z6 1 add um6 =
+    um6 transpose um6c =
+    F um6c matmul faltam =                    # [N,1] etapas que falharam
+    faltam 0 == seg =                         # [N,1] atividade segura: todas cumpridas
+    seg -1 scalar_mul ms =
+    ms 1 add inseg =
+    uns seg matmul seguras_n =
+    at seg matmul seguras_ac =
+    seguras_ac seguras_n taxa seguras_taxa =
+    uns inseg matmul inseguras_n =
+    at inseg matmul inseguras_ac =
+    inseguras_ac inseguras_n taxa inseguras_taxa =
+
+    # a tabela de risco: 0, 1, 2, 3 ou mais etapas faltando
+    faltam -1 scalar_mul nf =
+    nf 3 add d3 =
+    d3 relu r3 =
+    r3 -1 scalar_mul nr3 =
+    nr3 3 add f3 =                            # min(faltam, 3)
+    r4 {dim0: 1, dim1: 4} reshape r4r =
+    r4r 0 scalar_mul 1 add o4 =
+    f3 o4 matmul fl =                         # [N,4] f3 em cada coluna
+    o r4r matmul rl =                         # [N,4] 0 1 2 3 em cada linha
+    fl rl == B =                              # [N,4] uma coluna por faixa
+    uns B matmul faltando_n =
+    at B matmul faltando_ac =
+    gt B matmul faltando_gr =
+    faltando_ac faltando_n taxa faltando_taxa =
+    faltando_gr faltando_n taxa faltando_grave =
+} return n, n_acidentes, n_graves, seguras_n, seguras_taxa, inseguras_n, inseguras_taxa, faltando_n, faltando_taxa, faltando_grave;

@@ -1,0 +1,32 @@
+# 02_label_prototype.mnd -- the prototype of an answer: the mean direction of its example reports
+#
+# Run by `describe` (_common.sh) or decide.py when corpus/labels.tsv gives an answer the
+# description "@exemplos". Its training reports (corpus/messages.tsv) were embedded by
+# 02_label_embed.mnd, 20 per call, into work/q/proto_in.csv: one whitened unit row (at 10^-3)
+# per report. This averages the rows and normalises the mean back to a unit row, the
+# same scale as a description's, written to work/q/new_u.csv; the caller appends it to
+# work/labels_u.csv. In 02_xlm_classify.mnd the prototype is one more row of that answer,
+# so "the nearest row wins" compares the report with the centre of the answer's examples
+# as well as with its written description (few-shot instead of zero-shot).
+mnd::quantmax = 2147483;
+mnd::quantmin = -2147483;
+mnd::quantres = 3;
+
+in::x = csv("work/q/proto_in.csv");       # [k,256] unit rows: raw values x1000
+in::ok = 256 1 ones;
+in::rk = 1 256 ones;
+
+calc::lambda_flow prototype(x, ok, rk) {
+    x ok matmul rs =                         # [k,1] (any column of k rows)
+    rs 0 scalar_mul 1 add ones_k =           # [k,1] ones
+    ones_k transpose uns =                   # [1,k]
+    uns ones_k matmul k =                     # [1,1] how many examples
+    uns x matmul soma =                       # [1,256] sum of the unit rows
+    soma 10 scalar_mul s10 =
+    k rk matmul kb =                         # [1,256] k on every column
+    s10 kb div m =                           # the mean x10, so the integer rounding stays small
+    m m mul ok matmul isqrt n =              # its length
+    m 1000 scalar_mul n rk matmul div u =    # the unit row at 10^-3, like a description's
+} return u, k, n;
+
+out::u = csv("work/q/new_u.csv");

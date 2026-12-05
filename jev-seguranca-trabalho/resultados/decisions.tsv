@@ -1,0 +1,672 @@
+2026-12-05T00:28:19	medio	xlm	579	0	333	medio	recorded:medio	No meio do serviço a operação perguntou se podia religar o circuito; o bloqueio não tinha etiqueta, mas não religaram.
+2026-12-05T00:28:48	bloqueio	xlm	537	0	142	bloqueio	recorded:bloqueio	No meio do serviço a operação perguntou se podia religar o circuito; o bloqueio não tinha etiqueta, mas não religaram.
+2026-12-05T00:28:49	medio	memory:verified	502	1	745	medio	recorded:medio	Um técnico sem treinamento substituiu o colega no meio do turno dentro do tanque e a atividade acabou sem incidentes.
+2026-12-05T00:28:49	nr33	xlm	498	1	826	nr33	recorded:nr33	Um técnico sem treinamento substituiu o colega no meio do turno dentro do tanque e a atividade acabou sem incidentes.
+2026-12-05T00:28:50	alto	xlm	491	1	848	alto	recorded:alto	O trabalhador desceu sem respirador no tanque de óleo, sentiu tontura com o cheiro forte e foi retirado às pressas.
+2026-12-05T00:28:51	epi	xlm	507	1	786	epi	recorded:epi	O trabalhador desceu sem respirador no tanque de óleo, sentiu tontura com o cheiro forte e foi retirado às pressas.
+2026-12-05T00:28:52	baixo	xlm	491	0	530	baixo	recorded:baixo	A PET foi preenchida completa e conferida pelo supervisor; a troca de cabo na galeria ocorreu sem problemas.
+2026-12-05T00:28:52	nenhuma	xlm	464	0	306	nenhuma	recorded:nenhuma	A PET foi preenchida completa e conferida pelo supervisor; a troca de cabo na galeria ocorreu sem problemas.
+2026-12-05T00:28:53	medio	xlm	506	0	384	medio	recorded:medio	Na conferência antes da entrada faltou o cinto paraquedista de um dos técnicos; trocaram o equipamento e só então desceram.
+2026-12-05T00:28:54	epi	xlm	514	0	350	epi	recorded:epi	Na conferência antes da entrada faltou o cinto paraquedista de um dos técnicos; trocaram o equipamento e só então desceram.
+2026-12-05T00:28:55	medio	memory:verified	492	1	581	medio	recorded:medio	Durante o serviço o vigia foi chamado para carregar material e a caixa subterrânea ficou sem acompanhamento por um tempo.
+2026-12-05T00:28:56	vigia	xlm	472	0	262	vigia	recorded:vigia	Durante o serviço o vigia foi chamado para carregar material e a caixa subterrânea ficou sem acompanhamento por um tempo.
+2026-12-05T00:28:56	baixo	xlm	512	1	732	baixo	recorded:baixo	Entrada na galeria liberada após medição de gases, bloqueio de energia e conferência dos EPIs; trabalho concluído sem alterações.
+2026-12-05T00:28:57	nenhuma	xlm	520	1	588	nenhuma	recorded:nenhuma	Entrada na galeria liberada após medição de gases, bloqueio de energia e conferência dos EPIs; trabalho concluído sem alterações.
+2026-12-05T00:28:58	medio	xlm	510	0	495	medio	recorded:medio	O tripé foi montado, mas o trabalhador não ficou conectado ao cabo do guincho durante parte do serviço no poço.
+2026-12-05T00:28:59	resgate	xlm	475	0	466	resgate	recorded:resgate	O tripé foi montado, mas o trabalhador não ficou conectado ao cabo do guincho durante parte do serviço no poço.
+2026-12-05T00:28:59	medio	memory:verified	483	1	934	medio	recorded:medio	O certificado do curso NR-33 do vigia estava vencido; ele foi substituído por um colega capacitado antes da entrada.
+2026-12-05T00:29:00	nr33	xlm	499	0	372	nr33	recorded:nr33	O certificado do curso NR-33 do vigia estava vencido; ele foi substituído por um colega capacitado antes da entrada.
+2026-12-05T00:29:01	baixo	memory:verified	513	1	618	baixo	recorded:baixo	A medição de gases mostrou oxigênio baixo na câmara; a equipe ventilou por meia hora, mediu de novo e só então entrou.
+2026-12-05T00:29:02	gases	xlm	488	1	756	gases	recorded:gases	A medição de gases mostrou oxigênio baixo na câmara; a equipe ventilou por meia hora, mediu de novo e só então entrou.
+2026-12-05T00:29:02	alto	xlm	506	1	560	alto	recorded:alto	Trabalhador sem curso de espaço confinado entrou na caixa espiral sem conhecer os riscos e se feriu ao acionar uma comporta.
+2026-12-05T00:29:03	nr33	xlm	499	0	185	nr33	recorded:nr33	Trabalhador sem curso de espaço confinado entrou na caixa espiral sem conhecer os riscos e se feriu ao acionar uma comporta.
+2026-12-05T00:29:04	medio	xlm	464	1	617	medio	recorded:medio	Ninguém tinha sido designado como vigia na PET; o supervisor indicou um e só então a equipe entrou.
+2026-12-05T00:29:05	vigia	xlm	476	1	550	vigia	recorded:vigia	Ninguém tinha sido designado como vigia na PET; o supervisor indicou um e só então a equipe entrou.
+2026-12-05T00:29:05	baixo	xlm	483	1	859	baixo	recorded:baixo	O eletricista chegou sem a luva isolante e a entrada na caixa subterrânea foi adiada até a luva certa chegar.
+2026-12-05T00:29:06	epi	xlm	472	1	695	epi	recorded:epi	O eletricista chegou sem a luva isolante e a entrada na caixa subterrânea foi adiada até a luva certa chegar.
+2026-12-05T00:29:07	medio	memory:verified	463	1	810	medio	recorded:medio	O vigia nunca tinha feito o curso de NR-33, ficou no posto durante a atividade e ninguém precisou de ajuda.
+2026-12-05T00:29:07	nr33	memory:verified	458	1	734	nr33	recorded:nr33	O vigia nunca tinha feito o curso de NR-33, ficou no posto durante a atividade e ninguém precisou de ajuda.
+2026-12-05T00:29:08	alto	xlm	479	0	454	alto	recorded:alto	A maca de resgate ficou no outro caminhão enquanto a equipe trabalhava na galeria, sem precisar ser usada.
+2026-12-05T00:29:09	resgate	xlm	474	0	342	resgate	recorded:resgate	A maca de resgate ficou no outro caminhão enquanto a equipe trabalhava na galeria, sem precisar ser usada.
+2026-12-05T00:29:10	alto	xlm	515	1	554	alto	recorded:alto	O trabalhador entrou no tubo de sucção sem óculos de proteção e um respingo de produto químico atingiu o olho dele.
+2026-12-05T00:29:11	epi	xlm	506	0	285	epi	recorded:epi	O trabalhador entrou no tubo de sucção sem óculos de proteção e um respingo de produto químico atingiu o olho dele.
+2026-12-05T00:29:14	medio	xlm	3238	0	425	medio	recorded:medio	O plano de resgate previa saída pela tampa norte, que estava bloqueada por carros; ninguém percebeu até o fim.
+2026-12-05T00:29:15	resgate	xlm	462	0	363	resgate	recorded:resgate	O plano de resgate previa saída pela tampa norte, que estava bloqueada por carros; ninguém percebeu até o fim.
+2026-12-05T00:29:16	alto	xlm	526	1	617	alto	recorded:alto	Pularam a medição de gases na câmara; o alarme de H2S tocou e o trabalhador saiu tonto e vomitando.
+2026-12-05T00:29:16	gases	memory:verified	584	1	719	gases	recorded:gases	Pularam a medição de gases na câmara; o alarme de H2S tocou e o trabalhador saiu tonto e vomitando.
+2026-12-05T00:29:17	medio	memory:verified	512	1	775	medio	recorded:medio	Não enviaram a foto do EPI no aplicativo; o supervisor conferiu por vídeo no meio da atividade e estava tudo certo.
+2026-12-05T00:29:18	nr33	xlm	536	0	478	nr33	recorded:nr33	Não enviaram a foto do EPI no aplicativo; o supervisor conferiu por vídeo no meio da atividade e estava tudo certo.
+2026-12-05T00:29:19	baixo	xlm	512	0	470	baixo	recorded:baixo	O teste de ausência de tensão não foi feito; a descida foi adiada até o eletricista testar e aterrar o circuito.
+2026-12-05T00:29:20	gases	xlm	504	1	868	gases	recorded:gases	O teste de ausência de tensão não foi feito; a descida foi adiada até o eletricista testar e aterrar o circuito.
+2026-12-05T00:29:20	medio	memory:verified	463	1	761	medio	recorded:medio	A equipe de resgate estava a quarenta minutos do local durante a atividade, longe do tempo previsto no plano.
+2026-12-05T00:29:21	resgate	memory:verified	468	1	625	resgate	recorded:resgate	A equipe de resgate estava a quarenta minutos do local durante a atividade, longe do tempo previsto no plano.
+2026-12-05T00:29:22	alto	memory:verified	482	1	609	alto	recorded:alto	O supervisor sem a capacitação liberou a entrada sem saber ler a PET e o técnico precisou ser retirado às pressas.
+2026-12-05T00:29:23	nr33	xlm	514	1	855	nr33	recorded:nr33	O supervisor sem a capacitação liberou a entrada sem saber ler a PET e o técnico precisou ser retirado às pressas.
+2026-12-05T00:29:23	medio	memory:verified	532	1	944	medio	recorded:medio	Ninguém na equipe sabia operar o guincho do tripé durante o serviço no tanque, mas não houve emergência.
+2026-12-05T00:29:24	resgate	memory:verified	548	1	714	resgate	recorded:resgate	Ninguém na equipe sabia operar o guincho do tripé durante o serviço no tanque, mas não houve emergência.
+2026-12-05T00:29:25	baixo	xlm	453	1	623	baixo	recorded:baixo	Nada fora do padrão na atividade da câmara transformadora: PET completa, todos treinados e vigia presente.
+2026-12-05T00:29:26	nenhuma	xlm	461	0	363	nenhuma	recorded:nenhuma	Nada fora do padrão na atividade da câmara transformadora: PET completa, todos treinados e vigia presente.
+2026-12-05T00:29:26	alto	memory:verified	557	1	609	alto	recorded:alto	Sem medição de gases, o técnico desceu na caixa subterrânea, sentiu cheiro de ovo podre e desmaiou; foi retirado pelo guincho.
+2026-12-05T00:29:27	gases	xlm	564	1	822	gases	recorded:gases	Sem medição de gases, o técnico desceu na caixa subterrânea, sentiu cheiro de ovo podre e desmaiou; foi retirado pelo guincho.
+2026-12-05T00:29:28	alto	xlm	491	0	544	alto	recorded:alto	O técnico entrou na caixa espiral sem cinto paraquedista, escorregou na escada e só não caiu porque se segurou no corrimão.
+2026-12-05T00:29:29	epi	memory:verified	507	1	579	epi	recorded:epi	O técnico entrou na caixa espiral sem cinto paraquedista, escorregou na escada e só não caiu porque se segurou no corrimão.
+2026-12-05T00:29:30	alto	xlm	535	1	763	alto	recorded:alto	O técnico desmaiou no poço de visita e não havia tripé nem guincho; levaram quarenta minutos para tirá-lo.
+2026-12-05T00:29:30	resgate	memory:verified	535	1	802	resgate	recorded:resgate	O técnico desmaiou no poço de visita e não havia tripé nem guincho; levaram quarenta minutos para tirá-lo.
+2026-12-05T00:29:31	medio	memory:verified	507	1	634	medio	recorded:medio	A ventilação forçada foi desligada por um tempo durante a soldagem no tanque e a medição continuou dentro do limite.
+2026-12-05T00:29:32	gases	xlm	501	0	283	gases	recorded:gases	A ventilação forçada foi desligada por um tempo durante a soldagem no tanque e a medição continuou dentro do limite.
+2026-12-05T00:29:33	medio	xlm	509	0	439	medio	recorded:medio	O vigia saiu do posto por uns dez minutos para buscar água enquanto a equipe estava na galeria; nada aconteceu nesse tempo.
+2026-12-05T00:29:33	vigia	xlm	505	0	340	vigia	recorded:vigia	O vigia saiu do posto por uns dez minutos para buscar água enquanto a equipe estava na galeria; nada aconteceu nesse tempo.
+2026-12-05T00:29:34	medio	memory:verified	469	1	680	medio	recorded:medio	O vigia ficou no celular e perdeu o controle de quantas pessoas estavam dentro da câmara, mas todos saíram bem.
+2026-12-05T00:29:35	vigia	xlm	450	1	605	vigia	recorded:vigia	O vigia ficou no celular e perdeu o controle de quantas pessoas estavam dentro da câmara, mas todos saíram bem.
+2026-12-05T00:29:36	baixo	memory:verified	581	1	801	baixo	recorded:baixo	Entrada na câmara transformadora com medição contínua de gases, circuito bloqueado e etiquetado; atividade concluída normalmente.
+2026-12-05T00:29:37	nenhuma	memory:verified	538	1	829	nenhuma	recorded:nenhuma	Entrada na câmara transformadora com medição contínua de gases, circuito bloqueado e etiquetado; atividade concluída normalmente.
+2026-12-05T00:29:37	alto	xlm	515	1	643	alto	recorded:alto	O vigia estava dormindo no carro quando o técnico pediu socorro pelo rádio de dentro do duto.
+2026-12-05T00:29:38	vigia	xlm	499	0	253	vigia	recorded:vigia	O vigia estava dormindo no carro quando o técnico pediu socorro pelo rádio de dentro do duto.
+2026-12-05T00:29:39	medio	xlm	520	0	494	medio	recorded:medio	A lista de entrada e saída não foi preenchida pelo vigia; no fim conferimos que ninguém ficou lá dentro.
+2026-12-05T00:29:40	vigia	xlm	579	1	626	vigia	recorded:vigia	A lista de entrada e saída não foi preenchida pelo vigia; no fim conferimos que ninguém ficou lá dentro.
+2026-12-05T00:29:41	medio	xlm	580	0	542	medio	recorded:medio	O bloqueio de energia foi feito só em um dos dois circuitos da galeria; o outro estava desligado e ninguém mexeu nele.
+2026-12-05T00:29:42	bloqueio	xlm	619	0	295	bloqueio	recorded:bloqueio	O bloqueio de energia foi feito só em um dos dois circuitos da galeria; o outro estava desligado e ninguém mexeu nele.
+2026-12-05T00:29:43	medio	xlm	591	0	534	medio	recorded:medio	Na checagem da PET apareceu um técnico sem o treinamento de espaço confinado; ele ficou de fora e a equipe entrou sem ele.
+2026-12-05T00:29:44	nr33	xlm	586	0	490	nr33	recorded:nr33	Na checagem da PET apareceu um técnico sem o treinamento de espaço confinado; ele ficou de fora e a equipe entrou sem ele.
+2026-12-05T00:29:44	alto	memory:verified	517	1	745	alto	recorded:alto	Sem equipe de resgate disponível, o técnico preso no duto esperou uma hora pelos bombeiros.
+2026-12-05T00:29:45	resgate	xlm	507	0	455	resgate	recorded:resgate	Sem equipe de resgate disponível, o técnico preso no duto esperou uma hora pelos bombeiros.
+2026-12-05T00:29:49	baixo	xlm	3396	1	838	baixo	recorded:baixo	A válvula de entrada do tanque estava fechada mas sem cadeado; colocaram o bloqueio antes de qualquer pessoa entrar.
+2026-12-05T00:29:50	bloqueio	xlm	554	0	320	bloqueio	recorded:bloqueio	A válvula de entrada do tanque estava fechada mas sem cadeado; colocaram o bloqueio antes de qualquer pessoa entrar.
+2026-12-05T00:29:51	alto	xlm	563	1	649	alto	recorded:alto	Não houve bloqueio de energia na caixa subterrânea e o eletricista sofreu uma descarga ao cortar o cabo.
+2026-12-05T00:29:52	bloqueio	xlm	616	0	339	bloqueio	recorded:bloqueio	Não houve bloqueio de energia na caixa subterrânea e o eletricista sofreu uma descarga ao cortar o cabo.
+2026-12-05T00:29:52	alto	memory:verified	649	1	826	alto	recorded:alto	Com o treinamento vencido, o trabalhador ignorou o alarme do detector porque não sabia o que significava e desmaiou na galeria.
+2026-12-05T00:29:53	nr33	xlm	598	1	589	nr33	recorded:nr33	Com o treinamento vencido, o trabalhador ignorou o alarme do detector porque não sabia o que significava e desmaiou na galeria.
+2026-12-05T00:29:54	alto	xlm	683	0	460	alto	recorded:alto	Não havia vigia e um caminhão estacionou sobre a tampa da caixa subterrânea com a equipe dentro.
+2026-12-05T00:29:55	vigia	xlm	536	0	497	vigia	recorded:vigia	Não havia vigia e um caminhão estacionou sobre a tampa da caixa subterrânea com a equipe dentro.
+2026-12-05T00:29:56	baixo	xlm	545	1	614	baixo	recorded:baixo	Limpeza do reservatório da subestação feita com todas as etapas da PET e equipe de resgate no local.
+2026-12-05T00:29:57	nenhuma	xlm	568	1	584	nenhuma	recorded:nenhuma	Limpeza do reservatório da subestação feita com todas as etapas da PET e equipe de resgate no local.
+2026-12-05T00:29:58	medio	memory:verified	521	1	589	medio	recorded:medio	Um dos trabalhadores autorizados estava com a reciclagem atrasada e trabalhou a manhã toda dentro da câmara sem problemas.
+2026-12-05T00:29:59	vigia	xlm	497	0	406	vigia	recorded:vigia	Um dos trabalhadores autorizados estava com a reciclagem atrasada e trabalhou a manhã toda dentro da câmara sem problemas.
+2026-12-05T00:29:59	medio	memory:verified	584	1	695	medio	recorded:medio	O guincho do tripé falhou no teste antes da entrada; trocaram o guincho e só depois a equipe entrou.
+2026-12-05T00:30:00	resgate	memory:verified	547	1	784	resgate	recorded:resgate	O guincho do tripé falhou no teste antes da entrada; trocaram o guincho e só depois a equipe entrou.
+2026-12-05T00:30:01	baixo	xlm	520	0	538	baixo	recorded:baixo	O registro da medição de gases foi preenchido depois do serviço, com valores de memória.
+2026-12-05T00:30:02	gases	xlm	529	0	514	gases	recorded:gases	O registro da medição de gases foi preenchido depois do serviço, com valores de memória.
+2026-12-05T00:30:03	alto	xlm	511	0	460	alto	recorded:alto	Sem capacete dentro da galeria, o eletricista bateu a cabeça numa bandeja de cabos e precisou de atendimento médico.
+2026-12-05T00:30:04	epi	xlm	557	0	213	epi	recorded:epi	Sem capacete dentro da galeria, o eletricista bateu a cabeça numa bandeja de cabos e precisou de atendimento médico.
+2026-12-05T00:30:04	medio	memory:verified	574	1	730	medio	recorded:medio	Descobrimos no meio do serviço que o curso NR-33 de um eletricista tinha vencido há duas semanas; ele saiu da galeria.
+2026-12-05T00:30:05	nr33	memory:verified	552	1	834	nr33	recorded:nr33	Descobrimos no meio do serviço que o curso NR-33 de um eletricista tinha vencido há duas semanas; ele saiu da galeria.
+2026-12-05T00:30:06	alto	memory:verified	571	1	826	alto	recorded:alto	Desceu no poço de visita sem cinto nem trava-queda, o degrau quebrou e ele caiu de uns dois metros.
+2026-12-05T00:30:07	epi	xlm	539	0	528	epi	recorded:epi	Desceu no poço de visita sem cinto nem trava-queda, o degrau quebrou e ele caiu de uns dois metros.
+2026-12-05T00:30:08	medio	xlm	553	0	472	medio	recorded:medio	O terceirizado entrou na caixa subterrânea sem comprovar o treinamento NR-33; só pedimos o certificado depois.
+2026-12-05T00:30:09	nr33	memory:verified	558	1	552	nr33	recorded:nr33	O terceirizado entrou na caixa subterrânea sem comprovar o treinamento NR-33; só pedimos o certificado depois.
+2026-12-05T00:30:09	baixo	xlm	571	0	499	baixo	recorded:baixo	O capacete estava sem a jugular, o vigia barrou a descida e o trabalhador ajustou o EPI antes de entrar.
+2026-12-05T00:30:10	epi	xlm	585	0	304	epi	recorded:epi	O capacete estava sem a jugular, o vigia barrou a descida e o trabalhador ajustou o EPI antes de entrar.
+2026-12-05T00:30:11	baixo	xlm	573	0	495	baixo	recorded:baixo	O cadeado de bloqueio do disjuntor não foi colocado; o supervisor percebeu antes da entrada e fez o bloqueio com etiqueta.
+2026-12-05T00:30:12	bloqueio	memory:verified	548	1	761	bloqueio	recorded:bloqueio	O cadeado de bloqueio do disjuntor não foi colocado; o supervisor percebeu antes da entrada e fez o bloqueio com etiqueta.
+2026-12-05T00:30:13	baixo	xlm	509	0	532	baixo	recorded:baixo	A reciclagem anual da NR-33 do supervisor venceu ontem; a PET só foi assinada depois que outro supervisor assumiu.
+2026-12-05T00:30:14	nr33	xlm	543	0	361	nr33	recorded:nr33	A reciclagem anual da NR-33 do supervisor venceu ontem; a PET só foi assinada depois que outro supervisor assumiu.
+2026-12-05T00:30:15	alto	xlm	557	0	419	alto	recorded:alto	A medição de gases não foi feita porque o detector estava quebrado; o eletricista passou mal dentro do poço de visita.
+2026-12-05T00:30:16	gases	xlm	587	0	474	gases	recorded:gases	A medição de gases não foi feita porque o detector estava quebrado; o eletricista passou mal dentro do poço de visita.
+2026-12-05T00:30:16	baixo	xlm	562	1	595	baixo	recorded:baixo	A equipe seguiu toda a permissão de entrada: bloqueio conferido, gases normais e comunicação com o vigia o tempo todo.
+2026-12-05T00:30:17	nenhuma	xlm	540	0	241	nenhuma	recorded:nenhuma	A equipe seguiu toda a permissão de entrada: bloqueio conferido, gases normais e comunicação com o vigia o tempo todo.
+2026-12-05T00:30:18	medio	memory:auto	171	2	796	medio	recorded:medio	A foto do EPI foi enviada só depois que a equipe já estava dentro da câmara, mas todos usavam o equipamento completo.
+2026-12-05T00:30:19	vigia	xlm	573	0	221	vigia	recorded:vigia	A foto do EPI foi enviada só depois que a equipe já estava dentro da câmara, mas todos usavam o equipamento completo.
+2026-12-05T00:30:20	medio	xlm	517	0	538	medio	recorded:medio	O cilindro de ar do kit de resgate estava vazio durante toda a atividade na câmara e ninguém conferiu.
+2026-12-05T00:30:21	resgate	xlm	548	0	367	resgate	recorded:resgate	O cilindro de ar do kit de resgate estava vazio durante toda a atividade na câmara e ninguém conferiu.
+2026-12-05T00:30:24	baixo	xlm	3336	1	559	baixo	recorded:baixo	PET completa na galeria de cabos, equipe com curso NR-33 em dia e plano de resgate com tripé montado; serviço sem ocorrências.
+2026-12-05T00:30:25	nenhuma	xlm	541	0	480	nenhuma	recorded:nenhuma	PET completa na galeria de cabos, equipe com curso NR-33 em dia e plano de resgate com tripé montado; serviço sem ocorrências.
+2026-12-05T00:30:26	alto	xlm	525	0	395	alto	recorded:alto	Sem bloqueio da válvula, entrou óleo quente no tanque com o técnico lá dentro e ele queimou as pernas.
+2026-12-05T00:30:27	bloqueio	xlm	572	0	388	bloqueio	recorded:bloqueio	Sem bloqueio da válvula, entrou óleo quente no tanque com o técnico lá dentro e ele queimou as pernas.
+2026-12-05T00:30:28	baixo	memory:auto	198	2	793	baixo	recorded:baixo	A PET estava sem o plano de resgate preenchido; o supervisor completou o plano com a equipe antes de liberar a entrada.
+2026-12-05T00:30:29	resgate	xlm	576	0	321	resgate	recorded:resgate	A PET estava sem o plano de resgate preenchido; o supervisor completou o plano com a equipe antes de liberar a entrada.
+2026-12-05T00:30:29	baixo	xlm	551	0	431	baixo	recorded:baixo	O tripé de resgate não estava no caminhão; a entrada foi adiada até o equipamento chegar e ser montado.
+2026-12-05T00:30:30	resgate	memory:verified	615	1	759	resgate	recorded:resgate	O tripé de resgate não estava no caminhão; a entrada foi adiada até o equipamento chegar e ser montado.
+2026-12-05T00:30:31	medio	xlm	555	0	499	medio	recorded:medio	Mediram os gases só na boca do poço de visita, não no fundo; o trabalho foi concluído sem alteração.
+2026-12-05T00:30:32	gases	xlm	554	0	466	gases	recorded:gases	Mediram os gases só na boca do poço de visita, não no fundo; o trabalho foi concluído sem alteração.
+2026-12-05T00:30:33	alto	memory:verified	554	1	712	alto	recorded:alto	A equipe entrou no tubo de sucção sem medir os gases e o detector pessoal disparou com o oxigênio em 17%.
+2026-12-05T00:30:34	gases	memory:verified	558	1	584	gases	recorded:gases	A equipe entrou no tubo de sucção sem medir os gases e o detector pessoal disparou com o oxigênio em 17%.
+2026-12-05T00:30:35	baixo	xlm	540	0	405	baixo	recorded:baixo	Inspeção mensal da caixa espiral realizada conforme a PET, com resgate de prontidão e monitoramento contínuo de gases.
+2026-12-05T00:30:35	nenhuma	xlm	580	0	294	nenhuma	recorded:nenhuma	Inspeção mensal da caixa espiral realizada conforme a PET, com resgate de prontidão e monitoramento contínuo de gases.
+2026-12-05T00:30:36	baixo	memory:verified	573	1	608	baixo	recorded:baixo	Na conferência da PET o vigia também estava escalado para descer; o supervisor separou as funções antes da entrada.
+2026-12-05T00:30:37	vigia	xlm	563	0	332	vigia	recorded:vigia	Na conferência da PET o vigia também estava escalado para descer; o supervisor separou as funções antes da entrada.
+2026-12-05T00:30:38	alto	xlm	509	1	604	alto	recorded:alto	O aterramento temporário foi retirado antes de todos saírem da câmara transformadora; ninguém encostou em nada.
+2026-12-05T00:30:39	bloqueio	xlm	492	1	562	bloqueio	recorded:bloqueio	O aterramento temporário foi retirado antes de todos saírem da câmara transformadora; ninguém encostou em nada.
+2026-12-05T00:30:39	medio	memory:verified	493	1	678	medio	recorded:medio	Durante o serviço na galeria de cabos um técnico tirou o capacete por alguns minutos por causa do calor; ninguém se machucou.
+2026-12-05T00:30:40	epi	xlm	515	0	272	epi	recorded:epi	Durante o serviço na galeria de cabos um técnico tirou o capacete por alguns minutos por causa do calor; ninguém se machucou.
+2026-12-05T00:30:41	alto	xlm	507	0	521	alto	recorded:alto	Sem luva isolante, o eletricista encostou num terminal dentro da câmara transformadora e levou um choque no braço.
+2026-12-05T00:30:42	epi	xlm	530	0	457	epi	recorded:epi	Sem luva isolante, o eletricista encostou num terminal dentro da câmara transformadora e levou um choque no braço.
+2026-12-05T00:30:43	baixo	xlm	485	1	607	baixo	recorded:baixo	Bloqueio e etiquetagem feitos, ventilação ligada e detector calibrado; inspeção no tubo de sucção concluída com segurança.
+2026-12-05T00:30:43	nenhuma	xlm	493	0	425	nenhuma	recorded:nenhuma	Bloqueio e etiquetagem feitos, ventilação ligada e detector calibrado; inspeção no tubo de sucção concluída com segurança.
+2026-12-05T00:30:44	alto	xlm	502	0	422	alto	recorded:alto	O monitor de gases indicou explosividade alta com o trabalhador dentro do tanque e a evacuação foi feita às pressas.
+2026-12-05T00:30:45	gases	xlm	557	0	384	gases	recorded:gases	O monitor de gases indicou explosividade alta com o trabalhador dentro do tanque e a evacuação foi feita às pressas.
+2026-12-05T00:30:46	alto	xlm	516	0	506	alto	recorded:alto	Entraram na galeria sem ventilação nem medição e dois trabalhadores tiveram dor de cabeça forte por monóxido de carbono.
+2026-12-05T00:30:46	gases	xlm	486	0	325	gases	recorded:gases	Entraram na galeria sem ventilação nem medição e dois trabalhadores tiveram dor de cabeça forte por monóxido de carbono.
+2026-12-05T00:30:47	medio	xlm	492	0	424	medio	recorded:medio	O plano de resgate não considerava o espaço apertado do duto e a maca não passaria pela abertura.
+2026-12-05T00:30:48	resgate	memory:verified	486	1	801	resgate	recorded:resgate	O plano de resgate não considerava o espaço apertado do duto e a maca não passaria pela abertura.
+2026-12-05T00:30:49	alto	xlm	473	0	548	alto	recorded:alto	O guincho do tripé travou na hora de retirar o trabalhador desacordado do tanque, pois nunca tinha sido testado.
+2026-12-05T00:30:49	resgate	memory:verified	462	1	695	resgate	recorded:resgate	O guincho do tripé travou na hora de retirar o trabalhador desacordado do tanque, pois nunca tinha sido testado.
+2026-12-05T00:30:50	medio	xlm	514	0	446	medio	recorded:medio	O detector de gás usado estava com a calibração vencida há um mês e a equipe só percebeu no fim da atividade.
+2026-12-05T00:30:51	gases	xlm	516	0	197	gases	recorded:gases	O detector de gás usado estava com a calibração vencida há um mês e a equipe só percebeu no fim da atividade.
+2026-12-05T00:30:52	medio	xlm	517	0	545	medio	recorded:medio	A foto com o EPI não foi enviada no aplicativo; o supervisor percebeu antes da entrada e a equipe só entrou depois de mandar a foto.
+2026-12-05T00:30:52	epi	xlm	474	0	331	epi	recorded:epi	A foto com o EPI não foi enviada no aplicativo; o supervisor percebeu antes da entrada e a equipe só entrou depois de mandar a foto.
+2026-12-05T00:30:53	baixo	memory:auto	172	2	840	baixo	recorded:baixo	Inspeção do tanque feita com a PET assinada, vigia acompanhando a entrada e equipe de resgate de prontidão.
+2026-12-05T00:30:54	nenhuma	memory:verified	515	1	850	nenhuma	recorded:nenhuma	Inspeção do tanque feita com a PET assinada, vigia acompanhando a entrada e equipe de resgate de prontidão.
+2026-12-05T00:30:55	alto	memory:auto	168	2	797	alto	recorded:alto	Sem treinamento NR-33, o eletricista entrou sozinho no poço de visita e ficou preso quando a escada cedeu.
+2026-12-05T00:30:55	epi	xlm	473	0	476	epi	recorded:epi	Sem treinamento NR-33, o eletricista entrou sozinho no poço de visita e ficou preso quando a escada cedeu.
+2026-12-05T00:30:59	alto	xlm	489	0	518	alto	recorded:alto	Sem vigia na entrada, o técnico desmaiou dentro da galeria e só foi encontrado vinte minutos depois por um colega.
+2026-12-05T00:31:00	vigia	xlm	508	0	374	vigia	recorded:vigia	Sem vigia na entrada, o técnico desmaiou dentro da galeria e só foi encontrado vinte minutos depois por um colega.
+2026-12-05T00:31:01	baixo	xlm	522	0	535	baixo	recorded:baixo	O telefone da equipe de resgate na PET estava errado; corrigimos e confirmamos o contato antes de descer.
+2026-12-05T00:31:02	resgate	xlm	532	0	262	resgate	recorded:resgate	O telefone da equipe de resgate na PET estava errado; corrigimos e confirmamos o contato antes de descer.
+2026-12-05T00:31:02	baixo	xlm	621	0	518	baixo	recorded:baixo	Todas as etapas da PET foram cumpridas na caixa subterrânea: foto do EPI enviada, gases medidos, vigia no posto e bloqueio feito.
+2026-12-05T00:31:03	nenhuma	xlm	524	0	340	nenhuma	recorded:nenhuma	Todas as etapas da PET foram cumpridas na caixa subterrânea: foto do EPI enviada, gases medidos, vigia no posto e bloqueio feito.
+2026-12-05T00:31:04	alto	xlm	524	0	481	alto	recorded:alto	A comporta não estava bloqueada e abriu durante a inspeção no tubo de sucção; a água subiu e a equipe saiu às pressas.
+2026-12-05T00:31:05	bloqueio	xlm	493	0	323	bloqueio	recorded:bloqueio	A comporta não estava bloqueada e abriu durante a inspeção no tubo de sucção; a água subiu e a equipe saiu às pressas.
+2026-12-05T00:31:06	baixo	memory:verified	491	1	570	baixo	recorded:baixo	Não houve monitoramento contínuo de gases na câmara transformadora, só a medição inicial, e ninguém sentiu nada.
+2026-12-05T00:31:06	gases	xlm	481	1	627	gases	recorded:gases	Não houve monitoramento contínuo de gases na câmara transformadora, só a medição inicial, e ninguém sentiu nada.
+2026-12-05T00:31:07	medio	memory:verified	512	1	600	medio	recorded:medio	O cinto paraquedista foi usado sem conectar o talabarte durante parte do trabalho no tanque, sem nenhuma queda.
+2026-12-05T00:31:08	epi	memory:verified	467	1	567	epi	recorded:epi	O cinto paraquedista foi usado sem conectar o talabarte durante parte do trabalho no tanque, sem nenhuma queda.
+2026-12-05T00:31:09	medio	memory:verified	470	1	716	medio	recorded:medio	O certificado de capacitação para espaço confinado não estava no sistema; a equipe entrou e depois confirmou que estava vencido.
+2026-12-05T00:31:09	nr33	memory:verified	493	1	771	nr33	recorded:nr33	O certificado de capacitação para espaço confinado não estava no sistema; a equipe entrou e depois confirmou que estava vencido.
+2026-12-05T00:31:10	alto	memory:verified	493	1	612	alto	recorded:alto	O trabalhador quebrou a perna dentro da caixa espiral e não havia maca nem rota de resgate; a retirada demorou duas horas.
+2026-12-05T00:31:11	resgate	xlm	495	0	339	resgate	recorded:resgate	O trabalhador quebrou a perna dentro da caixa espiral e não havia maca nem rota de resgate; a retirada demorou duas horas.
+2026-12-05T00:31:12	alto	xlm	498	0	546	alto	recorded:alto	O sistema hidráulico não foi bloqueado e a tampa da caixa espiral se moveu, prensando a mão do trabalhador.
+2026-12-05T00:31:12	bloqueio	xlm	519	0	413	bloqueio	recorded:bloqueio	O sistema hidráulico não foi bloqueado e a tampa da caixa espiral se moveu, prensando a mão do trabalhador.
+2026-12-05T00:31:13	alto	xlm	509	1	587	alto	recorded:alto	Um técnico desceu no poço de visita com botina comum em vez da botina de segurança; percebemos no meio do serviço.
+2026-12-05T00:31:14	epi	xlm	486	0	230	epi	recorded:epi	Um técnico desceu no poço de visita com botina comum em vez da botina de segurança; percebemos no meio do serviço.
+2026-12-05T00:31:15	alto	memory:verified	520	1	600	alto	recorded:alto	Nenhuma foto de EPI foi enviada e o técnico entrou de bermuda e sem botina; cortou a perna numa chapa dentro do duto.
+2026-12-05T00:31:15	epi	memory:verified	516	1	594	epi	recorded:epi	Nenhuma foto de EPI foi enviada e o técnico entrou de bermuda e sem botina; cortou a perna numa chapa dentro do duto.
+2026-12-05T00:31:16	alto	memory:verified	529	1	578	alto	recorded:alto	O vigia sem capacitação desceu para socorrer o colega e também ficou tonto; os dois foram retirados pelo resgate.
+2026-12-05T00:31:17	vigia	xlm	518	0	305	vigia	recorded:vigia	O vigia sem capacitação desceu para socorrer o colega e também ficou tonto; os dois foram retirados pelo resgate.
+2026-12-05T00:31:18	baixo	xlm	463	0	423	baixo	recorded:baixo	Checklist da PET cem por cento cumprido antes e durante a inspeção do poço de visita.
+2026-12-05T00:31:19	nenhuma	xlm	481	0	432	nenhuma	recorded:nenhuma	Checklist da PET cem por cento cumprido antes e durante a inspeção do poço de visita.
+2026-12-05T00:31:19	alto	memory:auto	162	2	832	alto	recorded:alto	Ninguém controlava a entrada e um segundo trabalhador desceu no tubo de sucção sem ser registrado e se feriu.
+2026-12-05T00:31:20	vigia	xlm	509	1	589	vigia	recorded:vigia	Ninguém controlava a entrada e um segundo trabalhador desceu no tubo de sucção sem ser registrado e se feriu.
+2026-12-05T00:31:21	medio	xlm	489	1	609	medio	recorded:medio	A medição de gases foi feita só no início; ninguém mediu de novo depois do almoço, mas os valores do fim do dia estavam normais.
+2026-12-05T00:31:22	gases	memory:verified	503	1	800	gases	recorded:gases	A medição de gases foi feita só no início; ninguém mediu de novo depois do almoço, mas os valores do fim do dia estavam normais.
+2026-12-05T00:31:22	baixo	memory:verified	497	1	615	baixo	recorded:baixo	Serviço de emenda de cabos na caixa subterrânea com vigia, medição de gases e tripé montado, sem nenhum incidente.
+2026-12-05T00:31:23	nenhuma	memory:verified	487	1	630	nenhuma	recorded:nenhuma	Serviço de emenda de cabos na caixa subterrânea com vigia, medição de gases e tripé montado, sem nenhum incidente.
+2026-12-05T00:31:24	medio	xlm	493	1	715	medio	recorded:medio	O vigia escalado faltou; a entrada só aconteceu quando outro vigia chegou e assumiu o posto.
+2026-12-05T00:31:25	vigia	memory:verified	472	1	689	vigia	recorded:vigia	O vigia escalado faltou; a entrada só aconteceu quando outro vigia chegou e assumiu o posto.
+2026-12-05T00:31:25	alto	memory:verified	503	1	731	alto	recorded:alto	Não existia plano de resgate: quando o trabalhador desmaiou, o colega desceu atrás dele sem proteção e acabou intoxicado.
+2026-12-05T00:31:26	resgate	xlm	499	0	467	resgate	recorded:resgate	Não existia plano de resgate: quando o trabalhador desmaiou, o colega desceu atrás dele sem proteção e acabou intoxicado.
+2026-12-05T00:31:27	medio	memory:verified	488	1	615	medio	recorded:medio	A etiqueta de bloqueio caiu durante o serviço e ficou no chão até o fim da atividade, sem religamento.
+2026-12-05T00:31:28	bloqueio	xlm	501	0	438	bloqueio	recorded:bloqueio	A etiqueta de bloqueio caiu durante o serviço e ficou no chão até o fim da atividade, sem religamento.
+2026-12-05T00:31:28	medio	memory:verified	468	1	596	medio	recorded:medio	O respirador de um dos trabalhadores estava com o filtro vencido; ele trabalhou meia hora assim até a troca, sem sintomas.
+2026-12-05T00:31:29	epi	xlm	499	0	335	epi	recorded:epi	O respirador de um dos trabalhadores estava com o filtro vencido; ele trabalhou meia hora assim até a troca, sem sintomas.
+2026-12-05T00:31:30	medio	xlm	605	0	508	medio	recorded:medio	O vigia trocou de turno sem passar as informações ao colega, que não sabia quem estava no tanque.
+2026-12-05T00:31:31	vigia	xlm	493	0	316	vigia	recorded:vigia	O vigia trocou de turno sem passar as informações ao colega, que não sabia quem estava no tanque.
+2026-12-05T00:31:34	alto	memory:auto	162	2	841	alto	recorded:alto	O vigia abandonou o posto e um trabalhador ficou preso no poço de visita sem conseguir pedir ajuda.
+2026-12-05T00:31:35	vigia	xlm	477	0	522	vigia	recorded:vigia	O vigia abandonou o posto e um trabalhador ficou preso no poço de visita sem conseguir pedir ajuda.
+2026-12-05T00:31:36	baixo	xlm	574	0	481	baixo	recorded:baixo	O multigás acusou metano na caixa subterrânea antes da entrada; a atividade foi suspensa e remarcada para o dia seguinte.
+2026-12-05T00:31:37	nr33	xlm	600	0	242	nr33	recorded:nr33	O multigás acusou metano na caixa subterrânea antes da entrada; a atividade foi suspensa e remarcada para o dia seguinte.
+2026-12-05T00:31:38	alto	memory:verified	503	1	590	alto	recorded:alto	Com a ventilação desligada e sem monitoramento, o soldador perdeu os sentidos dentro do duto e foi resgatado.
+2026-12-05T00:31:38	bloqueio	xlm	580	0	440	bloqueio	recorded:bloqueio	Com a ventilação desligada e sem monitoramento, o soldador perdeu os sentidos dentro do duto e foi resgatado.
+2026-12-05T00:31:39	baixo	memory:auto	188	2	798	baixo	recorded:baixo	Esqueceram de registrar a medição de gases na PET; o supervisor mandou medir de novo antes de qualquer pessoa descer.
+2026-12-05T00:31:40	gases	xlm	574	0	470	gases	recorded:gases	Esqueceram de registrar a medição de gases na PET; o supervisor mandou medir de novo antes de qualquer pessoa descer.
+2026-12-05T00:31:41	medio	xlm	582	0	405	medio	recorded:medio	A luva isolante tinha um pequeno furo e foi trocada no intervalo; o trabalho seguiu sem contato com partes energizadas.
+2026-12-05T00:31:42	epi	xlm	574	0	542	epi	recorded:epi	A luva isolante tinha um pequeno furo e foi trocada no intervalo; o trabalho seguiu sem contato com partes energizadas.
+2026-12-05T00:31:43	medio	memory:verified	570	1	681	medio	recorded:medio	O bloqueio foi registrado na PET mas não conferido no painel; no fim vimos que estava correto.
+2026-12-05T00:31:44	bloqueio	xlm	557	0	296	bloqueio	recorded:bloqueio	O bloqueio foi registrado na PET mas não conferido no painel; no fim vimos que estava correto.
+2026-12-05T00:31:45	alto	memory:verified	570	1	654	alto	recorded:alto	Sem cadeado nem etiqueta, o operador ligou o ventilador do duto com o trabalhador perto das pás e ele se machucou.
+2026-12-05T00:31:46	bloqueio	xlm	578	0	546	bloqueio	recorded:bloqueio	Sem cadeado nem etiqueta, o operador ligou o ventilador do duto com o trabalhador perto das pás e ele se machucou.
+2026-12-05T00:31:47	baixo	xlm	744	0	458	baixo	recorded:baixo	O detector de gás estava sem calibração; a medição foi refeita com outro aparelho e só depois a entrada foi liberada.
+2026-12-05T00:31:48	gases	memory:verified	543	1	829	gases	recorded:gases	O detector de gás estava sem calibração; a medição foi refeita com outro aparelho e só depois a entrada foi liberada.
+2026-12-05T00:31:48	baixo	xlm	616	0	461	baixo	recorded:baixo	O rádio do vigia não funcionava; trocaram o rádio e testaram a comunicação antes de liberar a descida.
+2026-12-05T00:31:49	vigia	xlm	526	0	418	vigia	recorded:vigia	O rádio do vigia não funcionava; trocaram o rádio e testaram a comunicação antes de liberar a descida.
+2026-12-05T00:31:50	baixo	xlm	580	1	721	baixo	recorded:baixo	Fotos do EPI no aplicativo, certificados NR-33 válidos e plano de resgate revisado; a entrada no tanque correu bem.
+2026-12-05T00:31:51	nenhuma	xlm	576	0	528	nenhuma	recorded:nenhuma	Fotos do EPI no aplicativo, certificados NR-33 válidos e plano de resgate revisado; a entrada no tanque correu bem.
+2026-12-05T00:31:52	baixo	memory:verified	526	1	801	baixo	recorded:baixo	Manutenção no duto de ventilação com todas as etapas da permissão cumpridas e nenhuma ocorrência registrada.
+2026-12-05T00:31:53	nenhuma	memory:verified	537	1	924	nenhuma	recorded:nenhuma	Manutenção no duto de ventilação com todas as etapas da permissão cumpridas e nenhuma ocorrência registrada.
+2026-12-05T00:31:54	alto	xlm	584	0	470	alto	recorded:alto	O cabo da galeria estava energizado porque o bloqueio foi feito no circuito errado; houve um arco elétrico perto do técnico.
+2026-12-05T00:31:54	bloqueio	memory:verified	552	1	599	bloqueio	recorded:bloqueio	O cabo da galeria estava energizado porque o bloqueio foi feito no circuito errado; houve um arco elétrico perto do técnico.
+2026-12-05T00:31:55	medio	memory:verified	544	1	583	medio	recorded:medio	O detector pessoal de um técnico ficou sem bateria no meio do serviço na galeria e ele trabalhou vinte minutos sem monitoramento.
+2026-12-05T00:31:56	gases	xlm	552	0	283	gases	recorded:gases	O detector pessoal de um técnico ficou sem bateria no meio do serviço na galeria e ele trabalhou vinte minutos sem monitoramento.
+2026-12-05T00:31:57	medio	memory:verified	527	1	666	medio	recorded:medio	A comunicação por rádio com o vigia falhou por meia hora durante o trabalho no duto e ninguém percebeu na hora.
+2026-12-05T00:31:58	vigia	xlm	549	0	436	vigia	recorded:vigia	A comunicação por rádio com o vigia falhou por meia hora durante o trabalho no duto e ninguém percebeu na hora.
+2026-12-05T00:31:59	medio	memory:verified	569	1	639	medio	recorded:medio	O cadeado usado no bloqueio era de um colega que já tinha ido embora e a chave ficou com ele durante o trabalho.
+2026-12-05T00:31:59	bloqueio	xlm	560	0	475	bloqueio	recorded:bloqueio	O cadeado usado no bloqueio era de um colega que já tinha ido embora e a chave ficou com ele durante o trabalho.
+2026-12-05T00:32:00	baixo	memory:auto	175	2	831	baixo	recorded:baixo	Atividade padrão na câmara subterrânea, todas as verificações da permissão de entrada em dia e ninguém se feriu.
+2026-12-05T00:32:01	nenhuma	memory:verified	545	1	849	nenhuma	recorded:nenhuma	Atividade padrão na câmara subterrânea, todas as verificações da permissão de entrada em dia e ninguém se feriu.
+2026-12-05T00:32:02	baixo	memory:verified	535	1	621	baixo	recorded:baixo	O supervisor de entrada assinou a PET com a capacitação de 40 horas vencida; o trabalho terminou sem ocorrências.
+2026-12-05T00:32:03	nr33	xlm	575	0	308	nr33	recorded:nr33	O supervisor de entrada assinou a PET com a capacitação de 40 horas vencida; o trabalho terminou sem ocorrências.
+2026-12-05T00:32:04	alto	memory:verified	541	1	732	alto	recorded:alto	Sem ninguém do lado de fora, o eletricista passou mal na câmara e saiu sozinho rastejando pela escada.
+2026-12-05T00:32:05	vigia	xlm	534	0	509	vigia	recorded:vigia	Sem ninguém do lado de fora, o eletricista passou mal na câmara e saiu sozinho rastejando pela escada.
+2026-12-05T00:32:05	medio	xlm	522	0	510	medio	recorded:medio	O vigia entrou no tanque para ajudar o colega e os dois ficaram sem ninguém na superfície quando a tampa caiu.
+2026-12-05T00:32:09	vigia	memory:verified	3208	1	623	vigia	recorded:vigia	O vigia entrou no tanque para ajudar o colega e os dois ficaram sem ninguém na superfície quando a tampa caiu.
+2026-12-05T00:32:10	baixo	memory:auto	212	2	773	baixo	recorded:baixo	Equipe treinada, gases medidos a cada hora e vigia com rádio; a limpeza da caixa espiral terminou no horário.
+2026-12-05T00:32:11	nenhuma	memory:verified	583	1	829	nenhuma	recorded:nenhuma	Equipe treinada, gases medidos a cada hora e vigia com rádio; a limpeza da caixa espiral terminou no horário.
+2026-12-05T00:32:12	baixo	xlm	662	0	468	baixo	recorded:baixo	Tudo conferido antes de descer no poço de visita: EPI com foto, oxigênio em 20,9% e guincho testado; trabalho tranquilo.
+2026-12-05T00:32:13	nenhuma	xlm	625	0	537	nenhuma	recorded:nenhuma	Tudo conferido antes de descer no poço de visita: EPI com foto, oxigênio em 20,9% e guincho testado; trabalho tranquilo.
+2026-12-05T00:32:13	alto	memory:verified	579	1	643	alto	recorded:alto	O circuito não foi bloqueado e alguém religou o disjuntor com o eletricista dentro da câmara; ele levou um choque.
+2026-12-05T00:32:14	bloqueio	xlm	516	0	461	bloqueio	recorded:bloqueio	O circuito não foi bloqueado e alguém religou o disjuntor com o eletricista dentro da câmara; ele levou um choque.
+2026-12-05T00:32:15	medio	xlm	542	0	388	medio	recorded:medio	O vigia acompanhava duas entradas ao mesmo tempo, em caixas diferentes, e não via nenhuma das duas o tempo todo.
+2026-12-05T00:32:16	vigia	xlm	569	0	493	vigia	recorded:vigia	O vigia acompanhava duas entradas ao mesmo tempo, em caixas diferentes, e não via nenhuma das duas o tempo todo.
+2026-12-05T00:32:17	alto	xlm	594	1	743	alto	recorded:alto	O terceirizado sem curso NR-33 tirou o respirador dentro do tanque achando que não precisava e foi hospitalizado.
+2026-12-05T00:32:18	nr33	memory:verified	544	1	739	nr33	recorded:nr33	O terceirizado sem curso NR-33 tirou o respirador dentro do tanque achando que não precisava e foi hospitalizado.
+2026-12-05T00:32:18	alto	memory:auto	178	2	775	medio	disputed	Ninguém sabia o que fazer quando o soldador caiu dentro do tubo de sucção; não havia plano de resgate.
+2026-12-05T00:32:19	vigia	xlm	580	0	304	vigia	recorded:vigia	Ninguém sabia o que fazer quando o soldador caiu dentro do tubo de sucção; não havia plano de resgate.
+2026-12-05T00:32:20	alto	memory:verified	527	1	707	alto	recorded:alto	O resgate foi improvisado com corda comum quando o eletricista passou mal na galeria e a corda arrebentou.
+2026-12-05T00:32:21	resgate	xlm	535	0	369	resgate	recorded:resgate	O resgate foi improvisado com corda comum quando o eletricista passou mal na galeria e a corda arrebentou.
+2026-12-05T00:32:22	alto	xlm	526	0	519	alto	recorded:alto	O ajudante sem curso NR-33 entrou no duto para buscar uma ferramenta, não sabia usar o detector e passou mal lá dentro.
+2026-12-05T00:32:23	nr33	xlm	542	0	456	nr33	recorded:nr33	O ajudante sem curso NR-33 entrou no duto para buscar uma ferramenta, não sabia usar o detector e passou mal lá dentro.
+2026-12-05T00:32:23	medio	memory:verified	525	1	695	medio	recorded:medio	A comporta foi bloqueada sem a etiqueta com o nome do responsável e o trabalho seguiu assim até o fim.
+2026-12-05T00:32:24	bloqueio	xlm	517	0	349	bloqueio	recorded:bloqueio	A comporta foi bloqueada sem a etiqueta com o nome do responsável e o trabalho seguiu assim até o fim.
+2026-12-05T00:32:25	medio	xlm	536	0	549	medio	recorded:medio	O ajudante novo ainda não tinha o curso NR-33, então ficou só na superfície organizando as ferramentas.
+2026-12-05T00:32:26	nr33	memory:verified	508	1	557	nr33	recorded:nr33	O ajudante novo ainda não tinha o curso NR-33, então ficou só na superfície organizando as ferramentas.
+2026-12-05T00:32:27	baixo	xlm	533	1	557	baixo	recorded:baixo	Faltou a etiqueta de bloqueio na chave seccionadora e a equipe esperou a etiquetagem antes de abrir a câmara.
+2026-12-05T00:32:28	bloqueio	memory:auto	197	2	779	bloqueio	recorded:bloqueio	Faltou a etiqueta de bloqueio na chave seccionadora e a equipe esperou a etiquetagem antes de abrir a câmara.
+2026-12-05T00:32:28	medio	memory:known	214	2	976	medio		No meio do serviço a operação perguntou se podia religar o circuito; o bloqueio não tinha etiqueta, mas não religaram.
+2026-12-05T00:32:29	bloqueio	memory:known	187	2	993	bloqueio		No meio do serviço a operação perguntou se podia religar o circuito; o bloqueio não tinha etiqueta, mas não religaram.
+2026-12-05T00:32:30	medio	memory:known	173	2	934	medio		Um técnico sem treinamento substituiu o colega no meio do turno dentro do tanque e a atividade acabou sem incidentes.
+2026-12-05T00:32:30	nr33	memory:known	183	2	969	nr33		Um técnico sem treinamento substituiu o colega no meio do turno dentro do tanque e a atividade acabou sem incidentes.
+2026-12-05T00:32:31	alto	memory:known	165	2	988	alto		O trabalhador desceu sem respirador no tanque de óleo, sentiu tontura com o cheiro forte e foi retirado às pressas.
+2026-12-05T00:32:32	epi	memory:known	182	2	886	epi		O trabalhador desceu sem respirador no tanque de óleo, sentiu tontura com o cheiro forte e foi retirado às pressas.
+2026-12-05T00:32:33	baixo	memory:auto	190	2	951	baixo	recorded:baixo	A PET foi preenchida completa e conferida pelo supervisor; a troca de cabo na galeria ocorreu sem problemas.
+2026-12-05T00:32:33	nenhuma	memory:known	191	2	954	nenhuma		A PET foi preenchida completa e conferida pelo supervisor; a troca de cabo na galeria ocorreu sem problemas.
+2026-12-05T00:32:34	medio	memory:known	181	2	852	medio		Na conferência antes da entrada faltou o cinto paraquedista de um dos técnicos; trocaram o equipamento e só então desceram.
+2026-12-05T00:32:35	epi	memory:known	179	2	960	epi		Na conferência antes da entrada faltou o cinto paraquedista de um dos técnicos; trocaram o equipamento e só então desceram.
+2026-12-05T00:32:35	medio	memory:known	177	2	967	medio		Durante o serviço o vigia foi chamado para carregar material e a caixa subterrânea ficou sem acompanhamento por um tempo.
+2026-12-05T00:32:36	vigia	memory:known	180	2	983	vigia		Durante o serviço o vigia foi chamado para carregar material e a caixa subterrânea ficou sem acompanhamento por um tempo.
+2026-12-05T00:32:37	baixo	memory:known	167	2	968	baixo		Entrada na galeria liberada após medição de gases, bloqueio de energia e conferência dos EPIs; trabalho concluído sem alterações.
+2026-12-05T00:32:37	nenhuma	memory:known	154	2	960	nenhuma		Entrada na galeria liberada após medição de gases, bloqueio de energia e conferência dos EPIs; trabalho concluído sem alterações.
+2026-12-05T00:32:38	medio	memory:known	154	2	803	medio		O tripé foi montado, mas o trabalhador não ficou conectado ao cabo do guincho durante parte do serviço no poço.
+2026-12-05T00:32:38	resgate	memory:known	147	2	966	resgate		O tripé foi montado, mas o trabalhador não ficou conectado ao cabo do guincho durante parte do serviço no poço.
+2026-12-05T00:32:39	medio	memory:known	154	2	927	medio		O certificado do curso NR-33 do vigia estava vencido; ele foi substituído por um colega capacitado antes da entrada.
+2026-12-05T00:32:40	nr33	memory:known	195	2	971	nr33		O certificado do curso NR-33 do vigia estava vencido; ele foi substituído por um colega capacitado antes da entrada.
+2026-12-05T00:32:40	baixo	memory:known	165	2	865	baixo		A medição de gases mostrou oxigênio baixo na câmara; a equipe ventilou por meia hora, mediu de novo e só então entrou.
+2026-12-05T00:32:43	gases	memory:known	167	2	987	gases		A medição de gases mostrou oxigênio baixo na câmara; a equipe ventilou por meia hora, mediu de novo e só então entrou.
+2026-12-05T00:32:44	alto	memory:known	202	2	971	alto		Trabalhador sem curso de espaço confinado entrou na caixa espiral sem conhecer os riscos e se feriu ao acionar uma comporta.
+2026-12-05T00:32:45	nr33	memory:known	200	2	992	nr33		Trabalhador sem curso de espaço confinado entrou na caixa espiral sem conhecer os riscos e se feriu ao acionar uma comporta.
+2026-12-05T00:32:45	medio	memory:known	193	2	892	medio		Ninguém tinha sido designado como vigia na PET; o supervisor indicou um e só então a equipe entrou.
+2026-12-05T00:32:46	vigia	memory:known	169	2	939	vigia		Ninguém tinha sido designado como vigia na PET; o supervisor indicou um e só então a equipe entrou.
+2026-12-05T00:32:47	baixo	memory:auto	177	2	903	baixo	recorded:baixo	O eletricista chegou sem a luva isolante e a entrada na caixa subterrânea foi adiada até a luva certa chegar.
+2026-12-05T00:32:47	epi	memory:known	150	2	970	epi		O eletricista chegou sem a luva isolante e a entrada na caixa subterrânea foi adiada até a luva certa chegar.
+2026-12-05T00:32:48	medio	memory:known	161	2	905	medio		O vigia nunca tinha feito o curso de NR-33, ficou no posto durante a atividade e ninguém precisou de ajuda.
+2026-12-05T00:32:49	nr33	memory:known	163	2	955	nr33		O vigia nunca tinha feito o curso de NR-33, ficou no posto durante a atividade e ninguém precisou de ajuda.
+2026-12-05T00:32:49	alto	memory:known	173	2	872	alto		A maca de resgate ficou no outro caminhão enquanto a equipe trabalhava na galeria, sem precisar ser usada.
+2026-12-05T00:32:50	resgate	memory:known	154	2	977	resgate		A maca de resgate ficou no outro caminhão enquanto a equipe trabalhava na galeria, sem precisar ser usada.
+2026-12-05T00:32:50	alto	memory:known	176	2	993	alto		O trabalhador entrou no tubo de sucção sem óculos de proteção e um respingo de produto químico atingiu o olho dele.
+2026-12-05T00:32:51	epi	memory:known	168	2	989	epi		O trabalhador entrou no tubo de sucção sem óculos de proteção e um respingo de produto químico atingiu o olho dele.
+2026-12-05T00:32:52	medio	memory:known	186	2	972	medio		O plano de resgate previa saída pela tampa norte, que estava bloqueada por carros; ninguém percebeu até o fim.
+2026-12-05T00:32:52	resgate	memory:known	153	2	950	resgate		O plano de resgate previa saída pela tampa norte, que estava bloqueada por carros; ninguém percebeu até o fim.
+2026-12-05T00:32:53	alto	memory:known	158	2	947	alto		Pularam a medição de gases na câmara; o alarme de H2S tocou e o trabalhador saiu tonto e vomitando.
+2026-12-05T00:32:53	gases	memory:known	149	2	989	gases		Pularam a medição de gases na câmara; o alarme de H2S tocou e o trabalhador saiu tonto e vomitando.
+2026-12-05T00:32:54	medio	memory:known	161	2	952	medio		Não enviaram a foto do EPI no aplicativo; o supervisor conferiu por vídeo no meio da atividade e estava tudo certo.
+2026-12-05T00:32:55	nr33	memory:known	185	2	971	nr33		Não enviaram a foto do EPI no aplicativo; o supervisor conferiu por vídeo no meio da atividade e estava tudo certo.
+2026-12-05T00:32:55	baixo	memory:known	161	2	910	baixo		O teste de ausência de tensão não foi feito; a descida foi adiada até o eletricista testar e aterrar o circuito.
+2026-12-05T00:32:56	gases	memory:known	166	2	922	gases		O teste de ausência de tensão não foi feito; a descida foi adiada até o eletricista testar e aterrar o circuito.
+2026-12-05T00:32:56	medio	memory:known	169	2	943	medio		A equipe de resgate estava a quarenta minutos do local durante a atividade, longe do tempo previsto no plano.
+2026-12-05T00:32:57	resgate	memory:known	154	2	993	resgate		A equipe de resgate estava a quarenta minutos do local durante a atividade, longe do tempo previsto no plano.
+2026-12-05T00:32:58	alto	memory:known	153	2	906	alto		O supervisor sem a capacitação liberou a entrada sem saber ler a PET e o técnico precisou ser retirado às pressas.
+2026-12-05T00:32:58	nr33	memory:known	153	2	960	nr33		O supervisor sem a capacitação liberou a entrada sem saber ler a PET e o técnico precisou ser retirado às pressas.
+2026-12-05T00:32:59	medio	memory:known	179	2	963	medio		Ninguém na equipe sabia operar o guincho do tripé durante o serviço no tanque, mas não houve emergência.
+2026-12-05T00:32:59	resgate	memory:known	150	2	980	resgate		Ninguém na equipe sabia operar o guincho do tripé durante o serviço no tanque, mas não houve emergência.
+2026-12-05T00:33:00	baixo	memory:known	157	2	972	baixo		Nada fora do padrão na atividade da câmara transformadora: PET completa, todos treinados e vigia presente.
+2026-12-05T00:33:01	nenhuma	memory:known	157	2	993	nenhuma		Nada fora do padrão na atividade da câmara transformadora: PET completa, todos treinados e vigia presente.
+2026-12-05T00:33:01	alto	memory:known	149	2	945	alto		Sem medição de gases, o técnico desceu na caixa subterrânea, sentiu cheiro de ovo podre e desmaiou; foi retirado pelo guincho.
+2026-12-05T00:33:02	gases	memory:known	232	2	905	gases		Sem medição de gases, o técnico desceu na caixa subterrânea, sentiu cheiro de ovo podre e desmaiou; foi retirado pelo guincho.
+2026-12-05T00:33:03	alto	memory:known	174	2	977	alto		O técnico entrou na caixa espiral sem cinto paraquedista, escorregou na escada e só não caiu porque se segurou no corrimão.
+2026-12-05T00:33:03	epi	memory:known	181	2	994	epi		O técnico entrou na caixa espiral sem cinto paraquedista, escorregou na escada e só não caiu porque se segurou no corrimão.
+2026-12-05T00:33:04	alto	memory:known	201	2	968	alto		O técnico desmaiou no poço de visita e não havia tripé nem guincho; levaram quarenta minutos para tirá-lo.
+2026-12-05T00:33:05	resgate	memory:known	167	2	992	resgate		O técnico desmaiou no poço de visita e não havia tripé nem guincho; levaram quarenta minutos para tirá-lo.
+2026-12-05T00:33:05	medio	memory:known	161	2	844	medio		A ventilação forçada foi desligada por um tempo durante a soldagem no tanque e a medição continuou dentro do limite.
+2026-12-05T00:33:06	gases	memory:known	187	2	967	gases		A ventilação forçada foi desligada por um tempo durante a soldagem no tanque e a medição continuou dentro do limite.
+2026-12-05T00:33:07	medio	memory:known	160	2	944	medio		O vigia saiu do posto por uns dez minutos para buscar água enquanto a equipe estava na galeria; nada aconteceu nesse tempo.
+2026-12-05T00:33:07	vigia	memory:known	152	2	984	vigia		O vigia saiu do posto por uns dez minutos para buscar água enquanto a equipe estava na galeria; nada aconteceu nesse tempo.
+2026-12-05T00:33:08	medio	memory:known	158	2	959	medio		O vigia ficou no celular e perdeu o controle de quantas pessoas estavam dentro da câmara, mas todos saíram bem.
+2026-12-05T00:33:08	vigia	memory:known	153	2	985	vigia		O vigia ficou no celular e perdeu o controle de quantas pessoas estavam dentro da câmara, mas todos saíram bem.
+2026-12-05T00:33:09	baixo	memory:known	166	2	953	baixo		Entrada na câmara transformadora com medição contínua de gases, circuito bloqueado e etiquetado; atividade concluída normalmente.
+2026-12-05T00:33:09	nenhuma	memory:known	152	2	941	nenhuma		Entrada na câmara transformadora com medição contínua de gases, circuito bloqueado e etiquetado; atividade concluída normalmente.
+2026-12-05T00:33:10	alto	memory:known	183	2	929	alto		O vigia estava dormindo no carro quando o técnico pediu socorro pelo rádio de dentro do duto.
+2026-12-05T00:33:11	vigia	memory:known	152	2	977	vigia		O vigia estava dormindo no carro quando o técnico pediu socorro pelo rádio de dentro do duto.
+2026-12-05T00:33:11	medio	memory:known	162	2	823	medio		A lista de entrada e saída não foi preenchida pelo vigia; no fim conferimos que ninguém ficou lá dentro.
+2026-12-05T00:33:12	vigia	memory:known	152	2	907	vigia		A lista de entrada e saída não foi preenchida pelo vigia; no fim conferimos que ninguém ficou lá dentro.
+2026-12-05T00:33:12	medio	memory:known	173	2	916	medio		O bloqueio de energia foi feito só em um dos dois circuitos da galeria; o outro estava desligado e ninguém mexeu nele.
+2026-12-05T00:33:13	bloqueio	memory:known	176	2	976	bloqueio		O bloqueio de energia foi feito só em um dos dois circuitos da galeria; o outro estava desligado e ninguém mexeu nele.
+2026-12-05T00:33:14	medio	memory:known	153	2	909	medio		Na checagem da PET apareceu um técnico sem o treinamento de espaço confinado; ele ficou de fora e a equipe entrou sem ele.
+2026-12-05T00:33:14	nr33	memory:known	161	2	979	nr33		Na checagem da PET apareceu um técnico sem o treinamento de espaço confinado; ele ficou de fora e a equipe entrou sem ele.
+2026-12-05T00:33:15	alto	memory:known	160	2	976	alto		Sem equipe de resgate disponível, o técnico preso no duto esperou uma hora pelos bombeiros.
+2026-12-05T00:33:15	resgate	memory:known	150	2	988	resgate		Sem equipe de resgate disponível, o técnico preso no duto esperou uma hora pelos bombeiros.
+2026-12-05T00:33:19	baixo	memory:known	2803	2	934	baixo		A válvula de entrada do tanque estava fechada mas sem cadeado; colocaram o bloqueio antes de qualquer pessoa entrar.
+2026-12-05T00:33:19	bloqueio	memory:known	175	2	973	bloqueio		A válvula de entrada do tanque estava fechada mas sem cadeado; colocaram o bloqueio antes de qualquer pessoa entrar.
+2026-12-05T00:33:20	alto	memory:known	192	2	842	alto		Não houve bloqueio de energia na caixa subterrânea e o eletricista sofreu uma descarga ao cortar o cabo.
+2026-12-05T00:33:21	bloqueio	memory:known	170	2	943	bloqueio		Não houve bloqueio de energia na caixa subterrânea e o eletricista sofreu uma descarga ao cortar o cabo.
+2026-12-05T00:33:21	alto	memory:known	170	2	974	alto		Com o treinamento vencido, o trabalhador ignorou o alarme do detector porque não sabia o que significava e desmaiou na galeria.
+2026-12-05T00:33:22	nr33	memory:known	154	2	959	nr33		Com o treinamento vencido, o trabalhador ignorou o alarme do detector porque não sabia o que significava e desmaiou na galeria.
+2026-12-05T00:33:22	alto	memory:known	188	2	877	alto		Não havia vigia e um caminhão estacionou sobre a tampa da caixa subterrânea com a equipe dentro.
+2026-12-05T00:33:23	vigia	memory:known	174	2	969	vigia		Não havia vigia e um caminhão estacionou sobre a tampa da caixa subterrânea com a equipe dentro.
+2026-12-05T00:33:24	baixo	memory:known	150	2	988	baixo		Limpeza do reservatório da subestação feita com todas as etapas da PET e equipe de resgate no local.
+2026-12-05T00:33:24	nenhuma	memory:known	188	2	994	nenhuma		Limpeza do reservatório da subestação feita com todas as etapas da PET e equipe de resgate no local.
+2026-12-05T00:33:25	medio	memory:known	142	2	958	medio		Um dos trabalhadores autorizados estava com a reciclagem atrasada e trabalhou a manhã toda dentro da câmara sem problemas.
+2026-12-05T00:33:25	vigia	memory:known	149	2	980	vigia		Um dos trabalhadores autorizados estava com a reciclagem atrasada e trabalhou a manhã toda dentro da câmara sem problemas.
+2026-12-05T00:33:26	medio	memory:auto	162	2	897	medio	recorded:medio	O guincho do tripé falhou no teste antes da entrada; trocaram o guincho e só depois a equipe entrou.
+2026-12-05T00:33:27	resgate	memory:known	166	2	973	resgate		O guincho do tripé falhou no teste antes da entrada; trocaram o guincho e só depois a equipe entrou.
+2026-12-05T00:33:27	baixo	memory:known	161	2	963	baixo		O registro da medição de gases foi preenchido depois do serviço, com valores de memória.
+2026-12-05T00:33:28	gases	memory:known	138	2	984	gases		O registro da medição de gases foi preenchido depois do serviço, com valores de memória.
+2026-12-05T00:33:28	alto	memory:known	157	2	983	alto		Sem capacete dentro da galeria, o eletricista bateu a cabeça numa bandeja de cabos e precisou de atendimento médico.
+2026-12-05T00:33:29	epi	memory:known	147	2	990	epi		Sem capacete dentro da galeria, o eletricista bateu a cabeça numa bandeja de cabos e precisou de atendimento médico.
+2026-12-05T00:33:30	medio	memory:known	154	2	943	medio		Descobrimos no meio do serviço que o curso NR-33 de um eletricista tinha vencido há duas semanas; ele saiu da galeria.
+2026-12-05T00:33:30	nr33	memory:known	164	2	986	nr33		Descobrimos no meio do serviço que o curso NR-33 de um eletricista tinha vencido há duas semanas; ele saiu da galeria.
+2026-12-05T00:33:31	alto	memory:known	152	2	989	alto		Desceu no poço de visita sem cinto nem trava-queda, o degrau quebrou e ele caiu de uns dois metros.
+2026-12-05T00:33:31	epi	memory:known	158	2	992	epi		Desceu no poço de visita sem cinto nem trava-queda, o degrau quebrou e ele caiu de uns dois metros.
+2026-12-05T00:33:32	medio	memory:auto	158	2	759	medio	recorded:medio	O terceirizado entrou na caixa subterrânea sem comprovar o treinamento NR-33; só pedimos o certificado depois.
+2026-12-05T00:33:33	nr33	memory:known	162	2	989	nr33		O terceirizado entrou na caixa subterrânea sem comprovar o treinamento NR-33; só pedimos o certificado depois.
+2026-12-05T00:33:33	baixo	memory:known	183	2	875	baixo		O capacete estava sem a jugular, o vigia barrou a descida e o trabalhador ajustou o EPI antes de entrar.
+2026-12-05T00:33:34	epi	memory:known	150	2	955	epi		O capacete estava sem a jugular, o vigia barrou a descida e o trabalhador ajustou o EPI antes de entrar.
+2026-12-05T00:33:35	baixo	memory:auto	173	2	902	baixo	recorded:baixo	O cadeado de bloqueio do disjuntor não foi colocado; o supervisor percebeu antes da entrada e fez o bloqueio com etiqueta.
+2026-12-05T00:33:35	bloqueio	memory:known	182	2	989	bloqueio		O cadeado de bloqueio do disjuntor não foi colocado; o supervisor percebeu antes da entrada e fez o bloqueio com etiqueta.
+2026-12-05T00:33:36	baixo	memory:known	162	2	962	baixo		A reciclagem anual da NR-33 do supervisor venceu ontem; a PET só foi assinada depois que outro supervisor assumiu.
+2026-12-05T00:33:37	nr33	memory:known	159	2	984	nr33		A reciclagem anual da NR-33 do supervisor venceu ontem; a PET só foi assinada depois que outro supervisor assumiu.
+2026-12-05T00:33:38	alto	memory:auto	203	2	838	alto	recorded:alto	A medição de gases não foi feita porque o detector estava quebrado; o eletricista passou mal dentro do poço de visita.
+2026-12-05T00:33:38	gases	memory:known	188	2	958	gases		A medição de gases não foi feita porque o detector estava quebrado; o eletricista passou mal dentro do poço de visita.
+2026-12-05T00:33:39	baixo	memory:auto	194	2	828	baixo	recorded:baixo	A equipe seguiu toda a permissão de entrada: bloqueio conferido, gases normais e comunicação com o vigia o tempo todo.
+2026-12-05T00:33:40	nenhuma	memory:known	193	2	946	nenhuma		A equipe seguiu toda a permissão de entrada: bloqueio conferido, gases normais e comunicação com o vigia o tempo todo.
+2026-12-05T00:33:40	medio	memory:known	198	2	948	medio		A foto do EPI foi enviada só depois que a equipe já estava dentro da câmara, mas todos usavam o equipamento completo.
+2026-12-05T00:33:41	vigia	memory:known	181	2	922	vigia		A foto do EPI foi enviada só depois que a equipe já estava dentro da câmara, mas todos usavam o equipamento completo.
+2026-12-05T00:33:42	medio	memory:known	180	2	917	medio		O cilindro de ar do kit de resgate estava vazio durante toda a atividade na câmara e ninguém conferiu.
+2026-12-05T00:33:42	resgate	memory:known	185	2	985	resgate		O cilindro de ar do kit de resgate estava vazio durante toda a atividade na câmara e ninguém conferiu.
+2026-12-05T00:33:43	baixo	memory:known	185	2	958	baixo		PET completa na galeria de cabos, equipe com curso NR-33 em dia e plano de resgate com tripé montado; serviço sem ocorrências.
+2026-12-05T00:33:44	nenhuma	memory:known	199	2	962	nenhuma		PET completa na galeria de cabos, equipe com curso NR-33 em dia e plano de resgate com tripé montado; serviço sem ocorrências.
+2026-12-05T00:33:45	alto	memory:known	191	2	940	alto		Sem bloqueio da válvula, entrou óleo quente no tanque com o técnico lá dentro e ele queimou as pernas.
+2026-12-05T00:33:45	bloqueio	memory:known	183	2	977	bloqueio		Sem bloqueio da válvula, entrou óleo quente no tanque com o técnico lá dentro e ele queimou as pernas.
+2026-12-05T00:33:46	baixo	memory:known	211	2	966	baixo		A PET estava sem o plano de resgate preenchido; o supervisor completou o plano com a equipe antes de liberar a entrada.
+2026-12-05T00:33:47	resgate	memory:auto	176	2	894	resgate	recorded:resgate	A PET estava sem o plano de resgate preenchido; o supervisor completou o plano com a equipe antes de liberar a entrada.
+2026-12-05T00:33:47	baixo	memory:known	169	2	858	baixo		O tripé de resgate não estava no caminhão; a entrada foi adiada até o equipamento chegar e ser montado.
+2026-12-05T00:33:48	resgate	memory:known	180	2	986	resgate		O tripé de resgate não estava no caminhão; a entrada foi adiada até o equipamento chegar e ser montado.
+2026-12-05T00:33:49	medio	memory:known	182	2	826	medio		Mediram os gases só na boca do poço de visita, não no fundo; o trabalho foi concluído sem alteração.
+2026-12-05T00:33:49	gases	memory:known	183	2	983	gases		Mediram os gases só na boca do poço de visita, não no fundo; o trabalho foi concluído sem alteração.
+2026-12-05T00:33:50	alto	memory:known	182	2	901	alto		A equipe entrou no tubo de sucção sem medir os gases e o detector pessoal disparou com o oxigênio em 17%.
+2026-12-05T00:33:53	gases	memory:known	174	2	967	gases		A equipe entrou no tubo de sucção sem medir os gases e o detector pessoal disparou com o oxigênio em 17%.
+2026-12-05T00:33:54	baixo	memory:known	180	2	971	baixo		Inspeção mensal da caixa espiral realizada conforme a PET, com resgate de prontidão e monitoramento contínuo de gases.
+2026-12-05T00:33:55	nenhuma	memory:known	192	2	979	nenhuma		Inspeção mensal da caixa espiral realizada conforme a PET, com resgate de prontidão e monitoramento contínuo de gases.
+2026-12-05T00:33:55	baixo	memory:known	174	2	963	baixo		Na conferência da PET o vigia também estava escalado para descer; o supervisor separou as funções antes da entrada.
+2026-12-05T00:33:56	vigia	memory:known	181	2	961	vigia		Na conferência da PET o vigia também estava escalado para descer; o supervisor separou as funções antes da entrada.
+2026-12-05T00:33:57	alto	memory:known	200	2	952	alto		O aterramento temporário foi retirado antes de todos saírem da câmara transformadora; ninguém encostou em nada.
+2026-12-05T00:33:57	bloqueio	memory:known	191	2	983	bloqueio		O aterramento temporário foi retirado antes de todos saírem da câmara transformadora; ninguém encostou em nada.
+2026-12-05T00:33:58	medio	memory:known	184	2	931	medio		Durante o serviço na galeria de cabos um técnico tirou o capacete por alguns minutos por causa do calor; ninguém se machucou.
+2026-12-05T00:33:59	epi	memory:known	204	2	963	epi		Durante o serviço na galeria de cabos um técnico tirou o capacete por alguns minutos por causa do calor; ninguém se machucou.
+2026-12-05T00:33:59	alto	memory:known	170	2	964	alto		Sem luva isolante, o eletricista encostou num terminal dentro da câmara transformadora e levou um choque no braço.
+2026-12-05T00:34:00	epi	memory:known	180	2	967	epi		Sem luva isolante, o eletricista encostou num terminal dentro da câmara transformadora e levou um choque no braço.
+2026-12-05T00:34:01	baixo	memory:known	186	2	928	baixo		Bloqueio e etiquetagem feitos, ventilação ligada e detector calibrado; inspeção no tubo de sucção concluída com segurança.
+2026-12-05T00:34:01	nenhuma	memory:known	178	2	979	nenhuma		Bloqueio e etiquetagem feitos, ventilação ligada e detector calibrado; inspeção no tubo de sucção concluída com segurança.
+2026-12-05T00:34:02	alto	memory:known	180	2	947	alto		O monitor de gases indicou explosividade alta com o trabalhador dentro do tanque e a evacuação foi feita às pressas.
+2026-12-05T00:34:03	gases	memory:known	182	2	957	gases		O monitor de gases indicou explosividade alta com o trabalhador dentro do tanque e a evacuação foi feita às pressas.
+2026-12-05T00:34:03	alto	memory:known	178	2	961	alto		Entraram na galeria sem ventilação nem medição e dois trabalhadores tiveram dor de cabeça forte por monóxido de carbono.
+2026-12-05T00:34:04	gases	memory:known	191	2	995	gases		Entraram na galeria sem ventilação nem medição e dois trabalhadores tiveram dor de cabeça forte por monóxido de carbono.
+2026-12-05T00:34:05	medio	memory:known	171	2	923	medio		O plano de resgate não considerava o espaço apertado do duto e a maca não passaria pela abertura.
+2026-12-05T00:34:05	resgate	memory:known	176	2	993	resgate		O plano de resgate não considerava o espaço apertado do duto e a maca não passaria pela abertura.
+2026-12-05T00:34:06	alto	memory:known	216	2	883	alto		O guincho do tripé travou na hora de retirar o trabalhador desacordado do tanque, pois nunca tinha sido testado.
+2026-12-05T00:34:07	resgate	memory:known	218	2	993	resgate		O guincho do tripé travou na hora de retirar o trabalhador desacordado do tanque, pois nunca tinha sido testado.
+2026-12-05T00:34:07	medio	memory:known	171	2	902	medio		O detector de gás usado estava com a calibração vencida há um mês e a equipe só percebeu no fim da atividade.
+2026-12-05T00:34:08	gases	memory:known	209	2	975	gases		O detector de gás usado estava com a calibração vencida há um mês e a equipe só percebeu no fim da atividade.
+2026-12-05T00:34:09	medio	memory:known	170	2	801	medio		A foto com o EPI não foi enviada no aplicativo; o supervisor percebeu antes da entrada e a equipe só entrou depois de mandar a foto.
+2026-12-05T00:34:09	epi	memory:known	182	2	885	epi		A foto com o EPI não foi enviada no aplicativo; o supervisor percebeu antes da entrada e a equipe só entrou depois de mandar a foto.
+2026-12-05T00:34:10	baixo	memory:known	202	2	954	baixo		Inspeção do tanque feita com a PET assinada, vigia acompanhando a entrada e equipe de resgate de prontidão.
+2026-12-05T00:34:11	nenhuma	memory:known	172	2	968	nenhuma		Inspeção do tanque feita com a PET assinada, vigia acompanhando a entrada e equipe de resgate de prontidão.
+2026-12-05T00:34:11	alto	memory:known	173	2	977	alto		Sem treinamento NR-33, o eletricista entrou sozinho no poço de visita e ficou preso quando a escada cedeu.
+2026-12-05T00:34:12	epi	memory:known	185	2	961	epi		Sem treinamento NR-33, o eletricista entrou sozinho no poço de visita e ficou preso quando a escada cedeu.
+2026-12-05T00:34:13	alto	memory:known	181	2	905	alto		Sem vigia na entrada, o técnico desmaiou dentro da galeria e só foi encontrado vinte minutos depois por um colega.
+2026-12-05T00:34:13	vigia	memory:known	192	2	955	vigia		Sem vigia na entrada, o técnico desmaiou dentro da galeria e só foi encontrado vinte minutos depois por um colega.
+2026-12-05T00:34:14	baixo	memory:known	166	2	937	baixo		O telefone da equipe de resgate na PET estava errado; corrigimos e confirmamos o contato antes de descer.
+2026-12-05T00:34:15	resgate	memory:known	214	2	970	resgate		O telefone da equipe de resgate na PET estava errado; corrigimos e confirmamos o contato antes de descer.
+2026-12-05T00:34:15	baixo	memory:known	185	2	976	baixo		Todas as etapas da PET foram cumpridas na caixa subterrânea: foto do EPI enviada, gases medidos, vigia no posto e bloqueio feito.
+2026-12-05T00:34:16	nenhuma	memory:known	184	2	989	nenhuma		Todas as etapas da PET foram cumpridas na caixa subterrânea: foto do EPI enviada, gases medidos, vigia no posto e bloqueio feito.
+2026-12-05T00:34:17	alto	memory:known	178	2	889	alto		A comporta não estava bloqueada e abriu durante a inspeção no tubo de sucção; a água subiu e a equipe saiu às pressas.
+2026-12-05T00:34:17	bloqueio	memory:known	186	2	897	bloqueio		A comporta não estava bloqueada e abriu durante a inspeção no tubo de sucção; a água subiu e a equipe saiu às pressas.
+2026-12-05T00:34:18	baixo	memory:auto	220	2	920	baixo	recorded:baixo	Não houve monitoramento contínuo de gases na câmara transformadora, só a medição inicial, e ninguém sentiu nada.
+2026-12-05T00:34:19	gases	memory:known	177	2	949	gases		Não houve monitoramento contínuo de gases na câmara transformadora, só a medição inicial, e ninguém sentiu nada.
+2026-12-05T00:34:20	medio	memory:known	178	2	963	medio		O cinto paraquedista foi usado sem conectar o talabarte durante parte do trabalho no tanque, sem nenhuma queda.
+2026-12-05T00:34:20	epi	memory:known	200	2	991	epi		O cinto paraquedista foi usado sem conectar o talabarte durante parte do trabalho no tanque, sem nenhuma queda.
+2026-12-05T00:34:21	medio	memory:known	179	2	961	medio		O certificado de capacitação para espaço confinado não estava no sistema; a equipe entrou e depois confirmou que estava vencido.
+2026-12-05T00:34:22	nr33	memory:known	188	2	990	nr33		O certificado de capacitação para espaço confinado não estava no sistema; a equipe entrou e depois confirmou que estava vencido.
+2026-12-05T00:34:22	alto	memory:known	206	2	970	alto		O trabalhador quebrou a perna dentro da caixa espiral e não havia maca nem rota de resgate; a retirada demorou duas horas.
+2026-12-05T00:34:23	resgate	memory:known	179	2	979	resgate		O trabalhador quebrou a perna dentro da caixa espiral e não havia maca nem rota de resgate; a retirada demorou duas horas.
+2026-12-05T00:34:24	alto	memory:known	185	2	963	alto		O sistema hidráulico não foi bloqueado e a tampa da caixa espiral se moveu, prensando a mão do trabalhador.
+2026-12-05T00:34:24	bloqueio	memory:known	222	2	984	bloqueio		O sistema hidráulico não foi bloqueado e a tampa da caixa espiral se moveu, prensando a mão do trabalhador.
+2026-12-05T00:34:25	alto	memory:known	190	2	883	alto		Um técnico desceu no poço de visita com botina comum em vez da botina de segurança; percebemos no meio do serviço.
+2026-12-05T00:34:29	epi	memory:known	176	2	958	epi		Um técnico desceu no poço de visita com botina comum em vez da botina de segurança; percebemos no meio do serviço.
+2026-12-05T00:34:29	alto	memory:known	200	2	976	alto		Nenhuma foto de EPI foi enviada e o técnico entrou de bermuda e sem botina; cortou a perna numa chapa dentro do duto.
+2026-12-05T00:34:30	epi	memory:known	183	2	993	epi		Nenhuma foto de EPI foi enviada e o técnico entrou de bermuda e sem botina; cortou a perna numa chapa dentro do duto.
+2026-12-05T00:34:31	alto	memory:known	175	2	958	alto		O vigia sem capacitação desceu para socorrer o colega e também ficou tonto; os dois foram retirados pelo resgate.
+2026-12-05T00:34:31	vigia	memory:known	186	2	987	vigia		O vigia sem capacitação desceu para socorrer o colega e também ficou tonto; os dois foram retirados pelo resgate.
+2026-12-05T00:34:32	baixo	memory:known	198	2	943	baixo		Checklist da PET cem por cento cumprido antes e durante a inspeção do poço de visita.
+2026-12-05T00:34:33	nenhuma	memory:known	192	2	987	nenhuma		Checklist da PET cem por cento cumprido antes e durante a inspeção do poço de visita.
+2026-12-05T00:34:33	alto	memory:known	180	2	979	alto		Ninguém controlava a entrada e um segundo trabalhador desceu no tubo de sucção sem ser registrado e se feriu.
+2026-12-05T00:34:34	vigia	memory:known	196	2	928	vigia		Ninguém controlava a entrada e um segundo trabalhador desceu no tubo de sucção sem ser registrado e se feriu.
+2026-12-05T00:34:35	medio	memory:known	189	2	883	medio		A medição de gases foi feita só no início; ninguém mediu de novo depois do almoço, mas os valores do fim do dia estavam normais.
+2026-12-05T00:34:35	gases	memory:known	173	2	992	gases		A medição de gases foi feita só no início; ninguém mediu de novo depois do almoço, mas os valores do fim do dia estavam normais.
+2026-12-05T00:34:36	baixo	memory:auto	192	2	947	baixo	recorded:baixo	Serviço de emenda de cabos na caixa subterrânea com vigia, medição de gases e tripé montado, sem nenhum incidente.
+2026-12-05T00:34:37	nenhuma	memory:known	173	2	967	nenhuma		Serviço de emenda de cabos na caixa subterrânea com vigia, medição de gases e tripé montado, sem nenhum incidente.
+2026-12-05T00:34:38	medio	memory:known	185	2	836	medio		O vigia escalado faltou; a entrada só aconteceu quando outro vigia chegou e assumiu o posto.
+2026-12-05T00:34:38	vigia	memory:known	187	2	989	vigia		O vigia escalado faltou; a entrada só aconteceu quando outro vigia chegou e assumiu o posto.
+2026-12-05T00:34:39	alto	memory:known	175	2	978	alto		Não existia plano de resgate: quando o trabalhador desmaiou, o colega desceu atrás dele sem proteção e acabou intoxicado.
+2026-12-05T00:34:40	resgate	memory:known	161	2	976	resgate		Não existia plano de resgate: quando o trabalhador desmaiou, o colega desceu atrás dele sem proteção e acabou intoxicado.
+2026-12-05T00:34:40	medio	memory:known	162	2	947	medio		A etiqueta de bloqueio caiu durante o serviço e ficou no chão até o fim da atividade, sem religamento.
+2026-12-05T00:34:41	bloqueio	memory:known	205	2	975	bloqueio		A etiqueta de bloqueio caiu durante o serviço e ficou no chão até o fim da atividade, sem religamento.
+2026-12-05T00:34:41	medio	memory:known	154	2	966	medio		O respirador de um dos trabalhadores estava com o filtro vencido; ele trabalhou meia hora assim até a troca, sem sintomas.
+2026-12-05T00:34:42	epi	memory:known	156	2	957	epi		O respirador de um dos trabalhadores estava com o filtro vencido; ele trabalhou meia hora assim até a troca, sem sintomas.
+2026-12-05T00:34:42	medio	memory:known	150	2	958	medio		O vigia trocou de turno sem passar as informações ao colega, que não sabia quem estava no tanque.
+2026-12-05T00:34:43	vigia	memory:known	162	2	979	vigia		O vigia trocou de turno sem passar as informações ao colega, que não sabia quem estava no tanque.
+2026-12-05T00:34:44	alto	memory:known	154	2	957	alto		O vigia abandonou o posto e um trabalhador ficou preso no poço de visita sem conseguir pedir ajuda.
+2026-12-05T00:34:44	vigia	memory:known	147	2	922	vigia		O vigia abandonou o posto e um trabalhador ficou preso no poço de visita sem conseguir pedir ajuda.
+2026-12-05T00:34:45	baixo	memory:known	196	2	967	baixo		O multigás acusou metano na caixa subterrânea antes da entrada; a atividade foi suspensa e remarcada para o dia seguinte.
+2026-12-05T00:34:45	nr33	memory:known	151	2	990	nr33		O multigás acusou metano na caixa subterrânea antes da entrada; a atividade foi suspensa e remarcada para o dia seguinte.
+2026-12-05T00:34:46	alto	memory:known	163	2	952	alto		Com a ventilação desligada e sem monitoramento, o soldador perdeu os sentidos dentro do duto e foi resgatado.
+2026-12-05T00:34:47	bloqueio	memory:known	151	2	954	bloqueio		Com a ventilação desligada e sem monitoramento, o soldador perdeu os sentidos dentro do duto e foi resgatado.
+2026-12-05T00:34:47	baixo	memory:known	157	2	965	baixo		Esqueceram de registrar a medição de gases na PET; o supervisor mandou medir de novo antes de qualquer pessoa descer.
+2026-12-05T00:34:48	gases	memory:known	167	2	966	gases		Esqueceram de registrar a medição de gases na PET; o supervisor mandou medir de novo antes de qualquer pessoa descer.
+2026-12-05T00:34:48	medio	memory:known	145	2	958	medio		A luva isolante tinha um pequeno furo e foi trocada no intervalo; o trabalho seguiu sem contato com partes energizadas.
+2026-12-05T00:34:49	epi	memory:known	168	2	994	epi		A luva isolante tinha um pequeno furo e foi trocada no intervalo; o trabalho seguiu sem contato com partes energizadas.
+2026-12-05T00:34:50	medio	memory:known	167	2	958	medio		O bloqueio foi registrado na PET mas não conferido no painel; no fim vimos que estava correto.
+2026-12-05T00:34:50	bloqueio	memory:known	155	2	978	bloqueio		O bloqueio foi registrado na PET mas não conferido no painel; no fim vimos que estava correto.
+2026-12-05T00:34:51	alto	memory:known	162	2	942	alto		Sem cadeado nem etiqueta, o operador ligou o ventilador do duto com o trabalhador perto das pás e ele se machucou.
+2026-12-05T00:34:51	bloqueio	memory:known	156	2	930	bloqueio		Sem cadeado nem etiqueta, o operador ligou o ventilador do duto com o trabalhador perto das pás e ele se machucou.
+2026-12-05T00:34:52	baixo	memory:known	181	2	909	baixo		O detector de gás estava sem calibração; a medição foi refeita com outro aparelho e só depois a entrada foi liberada.
+2026-12-05T00:34:53	gases	memory:known	152	2	990	gases		O detector de gás estava sem calibração; a medição foi refeita com outro aparelho e só depois a entrada foi liberada.
+2026-12-05T00:34:53	baixo	memory:known	160	2	952	baixo		O rádio do vigia não funcionava; trocaram o rádio e testaram a comunicação antes de liberar a descida.
+2026-12-05T00:34:54	vigia	memory:known	157	2	975	vigia		O rádio do vigia não funcionava; trocaram o rádio e testaram a comunicação antes de liberar a descida.
+2026-12-05T00:34:55	baixo	memory:verified	501	1	730	baixo	recorded:baixo	Fotos do EPI no aplicativo, certificados NR-33 válidos e plano de resgate revisado; a entrada no tanque correu bem.
+2026-12-05T00:34:55	nenhuma	memory:known	163	2	860	nenhuma		Fotos do EPI no aplicativo, certificados NR-33 válidos e plano de resgate revisado; a entrada no tanque correu bem.
+2026-12-05T00:34:56	baixo	memory:known	148	2	983	baixo		Manutenção no duto de ventilação com todas as etapas da permissão cumpridas e nenhuma ocorrência registrada.
+2026-12-05T00:34:56	nenhuma	memory:known	158	2	997	nenhuma		Manutenção no duto de ventilação com todas as etapas da permissão cumpridas e nenhuma ocorrência registrada.
+2026-12-05T00:34:57	alto	memory:known	158	2	943	alto		O cabo da galeria estava energizado porque o bloqueio foi feito no circuito errado; houve um arco elétrico perto do técnico.
+2026-12-05T00:34:58	bloqueio	memory:known	150	2	995	bloqueio		O cabo da galeria estava energizado porque o bloqueio foi feito no circuito errado; houve um arco elétrico perto do técnico.
+2026-12-05T00:34:58	medio	memory:auto	188	2	897	medio	recorded:medio	O detector pessoal de um técnico ficou sem bateria no meio do serviço na galeria e ele trabalhou vinte minutos sem monitoramento.
+2026-12-05T00:34:59	gases	memory:known	149	2	902	gases		O detector pessoal de um técnico ficou sem bateria no meio do serviço na galeria e ele trabalhou vinte minutos sem monitoramento.
+2026-12-05T00:34:59	medio	memory:known	160	2	945	medio		A comunicação por rádio com o vigia falhou por meia hora durante o trabalho no duto e ninguém percebeu na hora.
+2026-12-05T00:35:00	vigia	memory:known	143	2	917	vigia		A comunicação por rádio com o vigia falhou por meia hora durante o trabalho no duto e ninguém percebeu na hora.
+2026-12-05T00:35:03	medio	memory:known	178	2	957	medio		O cadeado usado no bloqueio era de um colega que já tinha ido embora e a chave ficou com ele durante o trabalho.
+2026-12-05T00:35:04	bloqueio	memory:known	343	2	987	bloqueio		O cadeado usado no bloqueio era de um colega que já tinha ido embora e a chave ficou com ele durante o trabalho.
+2026-12-05T00:35:05	baixo	memory:known	184	2	976	baixo		Atividade padrão na câmara subterrânea, todas as verificações da permissão de entrada em dia e ninguém se feriu.
+2026-12-05T00:35:06	nenhuma	memory:known	167	2	987	nenhuma		Atividade padrão na câmara subterrânea, todas as verificações da permissão de entrada em dia e ninguém se feriu.
+2026-12-05T00:35:06	baixo	memory:known	155	2	978	baixo		O supervisor de entrada assinou a PET com a capacitação de 40 horas vencida; o trabalho terminou sem ocorrências.
+2026-12-05T00:35:07	nr33	memory:known	168	2	978	nr33		O supervisor de entrada assinou a PET com a capacitação de 40 horas vencida; o trabalho terminou sem ocorrências.
+2026-12-05T00:35:07	alto	memory:known	183	2	977	alto		Sem ninguém do lado de fora, o eletricista passou mal na câmara e saiu sozinho rastejando pela escada.
+2026-12-05T00:35:08	vigia	memory:known	144	2	939	vigia		Sem ninguém do lado de fora, o eletricista passou mal na câmara e saiu sozinho rastejando pela escada.
+2026-12-05T00:35:09	medio	memory:known	156	2	914	medio		O vigia entrou no tanque para ajudar o colega e os dois ficaram sem ninguém na superfície quando a tampa caiu.
+2026-12-05T00:35:09	vigia	memory:known	157	2	973	vigia		O vigia entrou no tanque para ajudar o colega e os dois ficaram sem ninguém na superfície quando a tampa caiu.
+2026-12-05T00:35:10	baixo	memory:known	147	2	965	baixo		Equipe treinada, gases medidos a cada hora e vigia com rádio; a limpeza da caixa espiral terminou no horário.
+2026-12-05T00:35:10	nenhuma	memory:known	162	2	991	nenhuma		Equipe treinada, gases medidos a cada hora e vigia com rádio; a limpeza da caixa espiral terminou no horário.
+2026-12-05T00:35:11	baixo	memory:known	166	2	880	baixo		Tudo conferido antes de descer no poço de visita: EPI com foto, oxigênio em 20,9% e guincho testado; trabalho tranquilo.
+2026-12-05T00:35:12	nenhuma	memory:known	172	2	885	nenhuma		Tudo conferido antes de descer no poço de visita: EPI com foto, oxigênio em 20,9% e guincho testado; trabalho tranquilo.
+2026-12-05T00:35:12	alto	memory:known	173	2	918	alto		O circuito não foi bloqueado e alguém religou o disjuntor com o eletricista dentro da câmara; ele levou um choque.
+2026-12-05T00:35:13	bloqueio	memory:known	157	2	950	bloqueio		O circuito não foi bloqueado e alguém religou o disjuntor com o eletricista dentro da câmara; ele levou um choque.
+2026-12-05T00:35:13	medio	memory:known	184	2	968	medio		O vigia acompanhava duas entradas ao mesmo tempo, em caixas diferentes, e não via nenhuma das duas o tempo todo.
+2026-12-05T00:35:14	vigia	memory:known	151	2	991	vigia		O vigia acompanhava duas entradas ao mesmo tempo, em caixas diferentes, e não via nenhuma das duas o tempo todo.
+2026-12-05T00:35:15	alto	memory:auto	179	2	819	alto	recorded:alto	O terceirizado sem curso NR-33 tirou o respirador dentro do tanque achando que não precisava e foi hospitalizado.
+2026-12-05T00:35:15	nr33	memory:known	162	2	989	nr33		O terceirizado sem curso NR-33 tirou o respirador dentro do tanque achando que não precisava e foi hospitalizado.
+2026-12-05T00:35:16	alto	memory:auto	169	2	810	medio	disputed	Ninguém sabia o que fazer quando o soldador caiu dentro do tubo de sucção; não havia plano de resgate.
+2026-12-05T00:35:17	vigia	memory:known	193	2	927	vigia		Ninguém sabia o que fazer quando o soldador caiu dentro do tubo de sucção; não havia plano de resgate.
+2026-12-05T00:35:17	alto	memory:known	151	2	983	alto		O resgate foi improvisado com corda comum quando o eletricista passou mal na galeria e a corda arrebentou.
+2026-12-05T00:35:18	resgate	memory:known	151	2	982	resgate		O resgate foi improvisado com corda comum quando o eletricista passou mal na galeria e a corda arrebentou.
+2026-12-05T00:35:18	alto	memory:auto	145	2	891	alto	recorded:alto	O ajudante sem curso NR-33 entrou no duto para buscar uma ferramenta, não sabia usar o detector e passou mal lá dentro.
+2026-12-05T00:35:19	nr33	memory:known	160	2	968	nr33		O ajudante sem curso NR-33 entrou no duto para buscar uma ferramenta, não sabia usar o detector e passou mal lá dentro.
+2026-12-05T00:35:20	medio	memory:known	188	2	938	medio		A comporta foi bloqueada sem a etiqueta com o nome do responsável e o trabalho seguiu assim até o fim.
+2026-12-05T00:35:20	bloqueio	memory:known	161	2	980	bloqueio		A comporta foi bloqueada sem a etiqueta com o nome do responsável e o trabalho seguiu assim até o fim.
+2026-12-05T00:35:21	medio	memory:known	162	2	942	medio		O ajudante novo ainda não tinha o curso NR-33, então ficou só na superfície organizando as ferramentas.
+2026-12-05T00:35:21	nr33	memory:known	148	2	989	nr33		O ajudante novo ainda não tinha o curso NR-33, então ficou só na superfície organizando as ferramentas.
+2026-12-05T00:35:22	baixo	memory:known	221	2	933	baixo		Faltou a etiqueta de bloqueio na chave seccionadora e a equipe esperou a etiquetagem antes de abrir a câmara.
+2026-12-05T00:35:23	bloqueio	memory:known	158	2	995	bloqueio		Faltou a etiqueta de bloqueio na chave seccionadora e a equipe esperou a etiquetagem antes de abrir a câmara.
+2026-12-05T00:35:23	baixo	memory:known	164	2	939	baixo		Relato: a reciclagem anual da NR-33 do supervisor venceu ontem; a PET só foi assinada depois que outro supervisor assumiu.
+2026-12-05T00:35:24	nr33	memory:known	193	2	972	nr33		Relato: a reciclagem anual da NR-33 do supervisor venceu ontem; a PET só foi assinada depois que outro supervisor assumiu.
+2026-12-05T00:35:24	alto	memory:known	163	2	970	alto		Nenhuma foto de EPI foi enviada e o técnico entrou de bermuda e sem botina; cortou a perna numa chapa dentro do duto!
+2026-12-05T00:35:25	epi	memory:known	172	2	992	epi		Nenhuma foto de EPI foi enviada e o técnico entrou de bermuda e sem botina; cortou a perna numa chapa dentro do duto!
+2026-12-05T00:35:26	baixo	memory:known	152	2	888	medio	disputed	O tripé de resgate não estava no caminhão; a entrada foi adiada até o equipamento chegar e ser montado!
+2026-12-05T00:35:26	resgate	memory:known	161	2	980	resgate		O tripé de resgate não estava no caminhão; a entrada foi adiada até o equipamento chegar e ser montado!
+2026-12-05T00:35:27	alto	memory:known	181	2	828	alto		A comporta não estava bloqueada e abriu durante a inspeção no tubo de sucção; a água subiu e a equipe saiu às pressas. Registrado na PET.
+2026-12-05T00:35:28	bloqueio	memory:known	153	2	882	bloqueio		A comporta não estava bloqueada e abriu durante a inspeção no tubo de sucção; a água subiu e a equipe saiu às pressas. Registrado na PET.
+2026-12-05T00:35:28	medio	memory:auto	155	2	833	baixo	disputed	O terceirizado entrou na caixa subterrânea sem comprovar o treinamento NR-33; só pedimos o certificado depois. Registrado na PET.
+2026-12-05T00:35:29	nr33	memory:known	151	2	973	nr33		O terceirizado entrou na caixa subterrânea sem comprovar o treinamento NR-33; só pedimos o certificado depois. Registrado na PET.
+2026-12-05T00:35:29	alto	memory:known	157	2	965	alto		Relato: o resgate foi improvisado com corda comum quando o eletricista passou mal na galeria e a corda arrebentou.
+2026-12-05T00:35:30	resgate	memory:known	187	2	973	resgate		Relato: o resgate foi improvisado com corda comum quando o eletricista passou mal na galeria e a corda arrebentou.
+2026-12-05T00:35:31	baixo	memory:known	153	2	872	baixo		A medição de gases mostrou oxigênio baixo na câmara; a equipe ventilou por meia hora, mediu de novo e só então entrou!
+2026-12-05T00:35:31	gases	memory:known	170	2	985	gases		A medição de gases mostrou oxigênio baixo na câmara; a equipe ventilou por meia hora, mediu de novo e só então entrou!
+2026-12-05T00:35:32	baixo	memory:known	158	2	961	baixo		Relato: atividade padrão na câmara subterrânea, todas as verificações da permissão de entrada em dia e ninguém se feriu.
+2026-12-05T00:35:32	nenhuma	memory:known	157	2	978	nenhuma		Relato: atividade padrão na câmara subterrânea, todas as verificações da permissão de entrada em dia e ninguém se feriu.
+2026-12-05T00:35:33	alto	memory:known	181	2	933	alto		Pularam a medição de gases na câmara; o alarme de H2S tocou e o trabalhador saiu tonto e vomitando!
+2026-12-05T00:35:34	gases	memory:known	150	2	988	gases		Pularam a medição de gases na câmara; o alarme de H2S tocou e o trabalhador saiu tonto e vomitando!
+2026-12-05T00:35:34	medio	memory:known	147	2	895	medio		Na checagem da PET apareceu um técnico sem o treinamento de espaço confinado; ele ficou de fora e a equipe entrou sem ele. Registrado na PET.
+2026-12-05T00:35:35	nr33	memory:known	155	2	956	nr33		Na checagem da PET apareceu um técnico sem o treinamento de espaço confinado; ele ficou de fora e a equipe entrou sem ele. Registrado na PET.
+2026-12-05T00:35:35	medio	memory:known	162	2	959	medio		O vigia ficou no celular e perdeu o controle de quantas pessoas estavam dentro da câmara, mas todos saíram bem!
+2026-12-05T00:35:39	vigia	memory:known	2939	2	983	vigia		O vigia ficou no celular e perdeu o controle de quantas pessoas estavam dentro da câmara, mas todos saíram bem!
+2026-12-05T00:35:40	medio	memory:known	199	2	827	medio		Relato: a medição de gases foi feita só no início; ninguém mediu de novo depois do almoço, mas os valores do fim do dia estavam normais.
+2026-12-05T00:35:41	gases	memory:known	221	2	988	gases		Relato: a medição de gases foi feita só no início; ninguém mediu de novo depois do almoço, mas os valores do fim do dia estavam normais.
+2026-12-05T00:35:41	alto	memory:known	197	2	931	alto		O técnico desmaiou no poço de visita e não havia tripé nem guincho; levaram quarenta minutos para tirá-lo. Registrado na PET.
+2026-12-05T00:35:42	resgate	memory:known	187	2	988	resgate		O técnico desmaiou no poço de visita e não havia tripé nem guincho; levaram quarenta minutos para tirá-lo. Registrado na PET.
+2026-12-05T00:35:43	alto	memory:auto	191	2	832	baixo	disputed	A equipe entrou no tubo de sucção sem medir os gases e o detector pessoal disparou com o oxigênio em 17%. Registrado na PET.
+2026-12-05T00:35:43	gases	memory:known	174	2	944	gases		A equipe entrou no tubo de sucção sem medir os gases e o detector pessoal disparou com o oxigênio em 17%. Registrado na PET.
+2026-12-05T00:35:44	medio	memory:known	185	2	924	medio		O vigia trocou de turno sem passar as informações ao colega, que não sabia quem estava no tanque. Registrado na PET.
+2026-12-05T00:35:45	vigia	memory:known	191	2	955	vigia		O vigia trocou de turno sem passar as informações ao colega, que não sabia quem estava no tanque. Registrado na PET.
+2026-12-05T00:35:45	baixo	memory:known	166	2	919	baixo		Checklist da PET cem por cento cumprido antes e durante a inspeção do poço de visita. Registrado na PET.
+2026-12-05T00:35:46	nenhuma	memory:known	191	2	971	nenhuma		Checklist da PET cem por cento cumprido antes e durante a inspeção do poço de visita. Registrado na PET.
+2026-12-05T00:35:47	baixo	memory:known	192	2	969	baixo		Relato: todas as etapas da PET foram cumpridas na caixa subterrânea: foto do EPI enviada, gases medidos, vigia no posto e bloqueio feito.
+2026-12-05T00:35:47	nenhuma	memory:known	185	2	985	nenhuma		Relato: todas as etapas da PET foram cumpridas na caixa subterrânea: foto do EPI enviada, gases medidos, vigia no posto e bloqueio feito.
+2026-12-05T00:35:48	medio	memory:known	187	2	931	medio		Durante o serviço na galeria de cabos um técnico tirou o capacete por alguns minutos por causa do calor; ninguém se machucou!
+2026-12-05T00:35:49	epi	memory:known	173	2	956	epi		Durante o serviço na galeria de cabos um técnico tirou o capacete por alguns minutos por causa do calor; ninguém se machucou!
+2026-12-05T00:35:49	medio	memory:known	177	2	915	medio		Relato: o plano de resgate previa saída pela tampa norte, que estava bloqueada por carros; ninguém percebeu até o fim.
+2026-12-05T00:35:50	resgate	memory:known	181	2	952	resgate		Relato: o plano de resgate previa saída pela tampa norte, que estava bloqueada por carros; ninguém percebeu até o fim.
+2026-12-05T00:35:51	medio	memory:known	183	2	917	medio		A etiqueta de bloqueio caiu durante o serviço e ficou no chão até o fim da atividade, sem religamento. Registrado na PET.
+2026-12-05T00:35:51	bloqueio	memory:known	200	2	954	bloqueio		A etiqueta de bloqueio caiu durante o serviço e ficou no chão até o fim da atividade, sem religamento. Registrado na PET.
+2026-12-05T00:35:52	medio	memory:auto	193	2	751	baixo	disputed	Relato: a foto com o EPI não foi enviada no aplicativo; o supervisor percebeu antes da entrada e a equipe só entrou depois de mandar a foto.
+2026-12-05T00:35:53	epi	memory:known	189	2	854	epi		Relato: a foto com o EPI não foi enviada no aplicativo; o supervisor percebeu antes da entrada e a equipe só entrou depois de mandar a foto.
+2026-12-05T00:35:54	medio	memory:known	194	2	763	medio		O tripé foi montado, mas o trabalhador não ficou conectado ao cabo do guincho durante parte do serviço no poço. Registrado na PET.
+2026-12-05T00:35:54	resgate	memory:known	184	2	950	resgate		O tripé foi montado, mas o trabalhador não ficou conectado ao cabo do guincho durante parte do serviço no poço. Registrado na PET.
+2026-12-05T00:35:55	alto	memory:known	187	2	975	alto		Sem treinamento NR-33, o eletricista entrou sozinho no poço de visita e ficou preso quando a escada cedeu!
+2026-12-05T00:35:56	epi	memory:known	174	2	962	epi		Sem treinamento NR-33, o eletricista entrou sozinho no poço de visita e ficou preso quando a escada cedeu!
+2026-12-05T00:35:56	baixo	memory:known	220	2	981	baixo		O supervisor de entrada assinou a PET com a capacitação de 40 horas vencida; o trabalho terminou sem ocorrências!
+2026-12-05T00:35:57	nr33	memory:known	178	2	972	nr33		O supervisor de entrada assinou a PET com a capacitação de 40 horas vencida; o trabalho terminou sem ocorrências!
+2026-12-05T00:35:58	alto	memory:auto	189	2	781	alto	recorded:alto	Não houve bloqueio de energia na caixa subterrânea e o eletricista sofreu uma descarga ao cortar o cabo!
+2026-12-05T00:35:58	bloqueio	memory:known	173	2	928	bloqueio		Não houve bloqueio de energia na caixa subterrânea e o eletricista sofreu uma descarga ao cortar o cabo!
+2026-12-05T00:35:59	baixo	memory:known	185	2	956	baixo		Entrada na galeria liberada após medição de gases, bloqueio de energia e conferência dos EPIs; trabalho concluído sem alterações!
+2026-12-05T00:36:00	nenhuma	memory:known	181	2	965	nenhuma		Entrada na galeria liberada após medição de gases, bloqueio de energia e conferência dos EPIs; trabalho concluído sem alterações!
+2026-12-05T00:36:00	medio	memory:known	175	2	937	medio		O bloqueio foi registrado na PET mas não conferido no painel; no fim vimos que estava correto!
+2026-12-05T00:36:01	bloqueio	memory:known	206	2	971	bloqueio		O bloqueio foi registrado na PET mas não conferido no painel; no fim vimos que estava correto!
+2026-12-05T00:36:02	alto	memory:known	197	2	909	alto		Relato: sem medição de gases, o técnico desceu na caixa subterrânea, sentiu cheiro de ovo podre e desmaiou; foi retirado pelo guincho.
+2026-12-05T00:36:03	gases	memory:known	182	2	902	gases		Relato: sem medição de gases, o técnico desceu na caixa subterrânea, sentiu cheiro de ovo podre e desmaiou; foi retirado pelo guincho.
+2026-12-05T00:36:03	medio	memory:known	167	2	779	medio		O vigia escalado faltou; a entrada só aconteceu quando outro vigia chegou e assumiu o posto. Registrado na PET.
+2026-12-05T00:36:04	vigia	memory:known	193	2	974	vigia		O vigia escalado faltou; a entrada só aconteceu quando outro vigia chegou e assumiu o posto. Registrado na PET.
+2026-12-05T00:36:05	alto	memory:known	174	2	829	alto		Relato: um técnico desceu no poço de visita com botina comum em vez da botina de segurança; percebemos no meio do serviço.
+2026-12-05T00:36:05	epi	memory:known	183	2	920	epi		Relato: um técnico desceu no poço de visita com botina comum em vez da botina de segurança; percebemos no meio do serviço.
+2026-12-05T00:36:06	alto	memory:auto	191	2	933	alto	recorded:alto	Relato: o ajudante sem curso NR-33 entrou no duto para buscar uma ferramenta, não sabia usar o detector e passou mal lá dentro.
+2026-12-05T00:36:07	nr33	memory:known	196	2	928	nr33		Relato: o ajudante sem curso NR-33 entrou no duto para buscar uma ferramenta, não sabia usar o detector e passou mal lá dentro.
+2026-12-05T00:36:08	medio	memory:auto	177	2	861	medio	recorded:medio	Relato: o vigia saiu do posto por uns dez minutos para buscar água enquanto a equipe estava na galeria; nada aconteceu nesse tempo.
+2026-12-05T00:36:08	vigia	memory:known	182	2	965	vigia		Relato: o vigia saiu do posto por uns dez minutos para buscar água enquanto a equipe estava na galeria; nada aconteceu nesse tempo.
+2026-12-05T00:36:09	alto	memory:known	193	2	883	alto		Relato: o circuito não foi bloqueado e alguém religou o disjuntor com o eletricista dentro da câmara; ele levou um choque.
+2026-12-05T00:36:10	bloqueio	memory:known	177	2	934	bloqueio		Relato: o circuito não foi bloqueado e alguém religou o disjuntor com o eletricista dentro da câmara; ele levou um choque.
+2026-12-05T00:36:10	alto	memory:known	177	2	955	alto		Sem capacete dentro da galeria, o eletricista bateu a cabeça numa bandeja de cabos e precisou de atendimento médico. Registrado na PET.
+2026-12-05T00:36:14	epi	memory:known	2945	2	975	epi		Sem capacete dentro da galeria, o eletricista bateu a cabeça numa bandeja de cabos e precisou de atendimento médico. Registrado na PET.
+2026-12-05T00:36:15	alto	memory:known	194	2	937	alto		Relato: sem ninguém do lado de fora, o eletricista passou mal na câmara e saiu sozinho rastejando pela escada.
+2026-12-05T00:36:15	vigia	memory:known	199	2	866	epi	disputed	Relato: sem ninguém do lado de fora, o eletricista passou mal na câmara e saiu sozinho rastejando pela escada.
+2026-12-05T00:36:16	baixo	memory:known	191	2	817	baixo		Relato: o teste de ausência de tensão não foi feito; a descida foi adiada até o eletricista testar e aterrar o circuito.
+2026-12-05T00:36:17	gases	memory:known	173	2	908	gases		Relato: o teste de ausência de tensão não foi feito; a descida foi adiada até o eletricista testar e aterrar o circuito.
+2026-12-05T00:36:17	baixo	memory:known	170	2	963	baixo		Equipe treinada, gases medidos a cada hora e vigia com rádio; a limpeza da caixa espiral terminou no horário!
+2026-12-05T00:36:18	nenhuma	memory:known	201	2	991	nenhuma		Equipe treinada, gases medidos a cada hora e vigia com rádio; a limpeza da caixa espiral terminou no horário!
+2026-12-05T00:36:19	medio	memory:known	188	2	771	medio		A ventilação forçada foi desligada por um tempo durante a soldagem no tanque e a medição continuou dentro do limite. Registrado na PET.
+2026-12-05T00:36:19	gases	memory:known	186	2	939	gases		A ventilação forçada foi desligada por um tempo durante a soldagem no tanque e a medição continuou dentro do limite. Registrado na PET.
+2026-12-05T00:36:20	baixo	memory:known	199	2	852	baixo		O capacete estava sem a jugular, o vigia barrou a descida e o trabalhador ajustou o EPI antes de entrar. Registrado na PET.
+2026-12-05T00:36:21	epi	memory:known	170	2	913	epi		O capacete estava sem a jugular, o vigia barrou a descida e o trabalhador ajustou o EPI antes de entrar. Registrado na PET.
+2026-12-05T00:36:22	baixo	memory:known	180	2	939	baixo		Inspeção do tanque feita com a PET assinada, vigia acompanhando a entrada e equipe de resgate de prontidão. Registrado na PET.
+2026-12-05T00:36:22	nenhuma	memory:known	186	2	933	nenhuma		Inspeção do tanque feita com a PET assinada, vigia acompanhando a entrada e equipe de resgate de prontidão. Registrado na PET.
+2026-12-05T00:36:23	alto	memory:known	192	2	886	alto		Sem vigia na entrada, o técnico desmaiou dentro da galeria e só foi encontrado vinte minutos depois por um colega!
+2026-12-05T00:36:23	vigia	memory:known	166	2	942	vigia		Sem vigia na entrada, o técnico desmaiou dentro da galeria e só foi encontrado vinte minutos depois por um colega!
+2026-12-05T00:36:24	medio	memory:auto	209	2	951	medio	recorded:medio	Ninguém na equipe sabia operar o guincho do tripé durante o serviço no tanque, mas não houve emergência!
+2026-12-05T00:36:25	resgate	memory:known	186	2	974	resgate		Ninguém na equipe sabia operar o guincho do tripé durante o serviço no tanque, mas não houve emergência!
+2026-12-05T00:36:26	baixo	xlm	566	0	484	baixo	recorded:baixo	A capacitação NR-33 do vigia não aparecia no sistema; a entrada esperou a confirmação do RH de que estava válida.
+2026-12-05T00:36:27	nr33	memory:verified	526	1	639	nr33	recorded:nr33	A capacitação NR-33 do vigia não aparecia no sistema; a entrada esperou a confirmação do RH de que estava válida.
+2026-12-05T00:36:28	medio	memory:verified	533	1	718	medio	recorded:medio	O técnico escalado não tinha o curso de espaço confinado; trocamos por um colega treinado antes de abrir a tampa.
+2026-12-05T00:36:28	nr33	xlm	570	0	513	nr33	recorded:nr33	O técnico escalado não tinha o curso de espaço confinado; trocamos por um colega treinado antes de abrir a tampa.
+2026-12-05T00:36:29	alto	memory:verified	578	1	683	alto	recorded:alto	O técnico entrou no duto sem máscara de proteção e inalou poeira de fibra; teve falta de ar e foi levado ao hospital.
+2026-12-05T00:36:30	epi	xlm	540	0	305	epi	recorded:epi	O técnico entrou no duto sem máscara de proteção e inalou poeira de fibra; teve falta de ar e foi levado ao hospital.
+2026-12-05T00:36:31	baixo	memory:auto	179	2	772	baixo	recorded:baixo	Todos os itens da PET conferidos pelo supervisor antes da descida no poço; a inspeção terminou sem problemas.
+2026-12-05T00:36:32	nr33	xlm	548	1	582	nr33	recorded:nr33	Todos os itens da PET conferidos pelo supervisor antes da descida no poço; a inspeção terminou sem problemas.
+2026-12-05T00:36:33	baixo	xlm	513	0	456	baixo	recorded:baixo	A ventilação da galeria ficou desligada uma hora por falta de gerador e os gases continuaram dentro do limite.
+2026-12-05T00:36:33	gases	xlm	530	0	452	gases	recorded:gases	A ventilação da galeria ficou desligada uma hora por falta de gerador e os gases continuaram dentro do limite.
+2026-12-05T00:36:34	baixo	memory:verified	535	1	618	baixo	recorded:baixo	Reparo no duto concluído seguindo cada etapa da permissão, com fotos de EPI enviadas e certificados em dia.
+2026-12-05T00:36:35	nenhuma	memory:verified	537	1	811	nenhuma	recorded:nenhuma	Reparo no duto concluído seguindo cada etapa da permissão, com fotos de EPI enviadas e certificados em dia.
+2026-12-05T00:36:36	baixo	xlm	554	0	543	baixo	recorded:baixo	A medição de gases da tarde foi pulada no tanque, mas o detector pessoal não acusou nada durante o serviço.
+2026-12-05T00:36:37	gases	memory:auto	175	2	810	gases	recorded:gases	A medição de gases da tarde foi pulada no tanque, mas o detector pessoal não acusou nada durante o serviço.
+2026-12-05T00:36:38	medio	xlm	570	1	614	medio	recorded:medio	O vigia se afastou para atender uma ligação enquanto o técnico estava no poço; voltou em cinco minutos.
+2026-12-05T00:36:38	vigia	xlm	487	0	525	vigia	recorded:vigia	O vigia se afastou para atender uma ligação enquanto o técnico estava no poço; voltou em cinco minutos.
+2026-12-05T00:36:39	medio	memory:verified	474	1	671	medio	recorded:medio	A equipe de resgate saiu para outra ocorrência no meio da atividade e o poço ficou sem cobertura por uma hora.
+2026-12-05T00:36:40	resgate	xlm	494	0	328	resgate	recorded:resgate	A equipe de resgate saiu para outra ocorrência no meio da atividade e o poço ficou sem cobertura por uma hora.
+2026-12-05T00:36:41	alto	xlm	508	0	381	alto	recorded:alto	O detector multigás não ligou na hora; a equipe esperou outro aparelho, mediu a atmosfera e só então entrou no duto.
+2026-12-05T00:36:41	epi	xlm	503	1	734	epi	recorded:epi	O detector multigás não ligou na hora; a equipe esperou outro aparelho, mediu a atmosfera e só então entrou no duto.
+2026-12-05T00:36:42	medio	memory:verified	443	1	644	medio	recorded:medio	Um técnico ficou sem luvas durante parte da limpeza do tanque e lavou as mãos depois; nenhum ferimento.
+2026-12-05T00:36:43	epi	xlm	463	0	341	epi	recorded:epi	Um técnico ficou sem luvas durante parte da limpeza do tanque e lavou as mãos depois; nenhum ferimento.
+2026-12-05T00:36:44	medio	memory:verified	549	1	720	medio	recorded:medio	O tripé de resgate foi montado longe da abertura e não serviria numa emergência; o serviço terminou sem problemas.
+2026-12-05T00:36:44	resgate	memory:auto	158	2	929	resgate	recorded:resgate	O tripé de resgate foi montado longe da abertura e não serviria numa emergência; o serviço terminou sem problemas.
+2026-12-05T00:36:45	alto	memory:auto	156	2	880	alto	recorded:alto	Sem trava-queda, o trabalhador perdeu o apoio na escada da caixa espiral e caiu, fraturando o pulso.
+2026-12-05T00:36:49	epi	memory:verified	3277	1	642	epi	recorded:epi	Sem trava-queda, o trabalhador perdeu o apoio na escada da caixa espiral e caiu, fraturando o pulso.
+2026-12-05T00:36:50	baixo	memory:verified	540	1	604	baixo	recorded:baixo	A equipe entrou no tanque com gases medidos, energia bloqueada, vigia atento e resgate preparado; tudo correu bem.
+2026-12-05T00:36:50	nenhuma	memory:auto	161	2	764	nenhuma	recorded:nenhuma	A equipe entrou no tanque com gases medidos, energia bloqueada, vigia atento e resgate preparado; tudo correu bem.
+2026-12-05T00:36:51	alto	memory:verified	528	1	743	alto	recorded:alto	O disjuntor não estava bloqueado e foi religado por engano; o eletricista na câmara sofreu um choque elétrico.
+2026-12-05T00:36:52	bloqueio	memory:auto	168	2	885	bloqueio	recorded:bloqueio	O disjuntor não estava bloqueado e foi religado por engano; o eletricista na câmara sofreu um choque elétrico.
+2026-12-05T00:36:53	medio	xlm	496	0	486	medio	recorded:medio	Na imagem mandada pelo aplicativo o trabalhador aparecia sem capacete; ele se equipou de novo e só desceu depois de outra imagem.
+2026-12-05T00:36:54	epi	xlm	502	0	367	epi	recorded:epi	Na imagem mandada pelo aplicativo o trabalhador aparecia sem capacete; ele se equipou de novo e só desceu depois de outra imagem.
+2026-12-05T00:36:54	medio	xlm	464	0	353	medio	recorded:medio	Não houve registro de quem entrou e saiu da galeria porque o vigia esqueceu a prancheta.
+2026-12-05T00:36:55	vigia	xlm	467	0	447	vigia	recorded:vigia	Não houve registro de quem entrou e saiu da galeria porque o vigia esqueceu a prancheta.
+2026-12-05T00:36:56	alto	memory:auto	171	2	861	alto	recorded:alto	O estagiário sem curso NR-33 desceu no poço sem saber dos riscos, entrou em pânico lá dentro e se feriu tentando sair.
+2026-12-05T00:36:57	nr33	memory:verified	544	1	578	nr33	recorded:nr33	O estagiário sem curso NR-33 desceu no poço sem saber dos riscos, entrou em pânico lá dentro e se feriu tentando sair.
+2026-12-05T00:36:57	alto	xlm	477	0	406	alto	recorded:alto	A válvula de vapor não foi bloqueada e abriu com a equipe dentro do tanque, causando queimaduras.
+2026-12-05T00:36:58	bloqueio	memory:auto	153	2	793	bloqueio	recorded:bloqueio	A válvula de vapor não foi bloqueada e abriu com a equipe dentro do tanque, causando queimaduras.
+2026-12-05T00:36:59	baixo	memory:auto	195	2	839	baixo	recorded:baixo	O plano de resgate da PET era de outra câmara; o supervisor refez o plano antes de liberar a descida.
+2026-12-05T00:37:00	resgate	memory:verified	534	1	652	resgate	recorded:resgate	O plano de resgate da PET era de outra câmara; o supervisor refez o plano antes de liberar a descida.
+2026-12-05T00:37:00	alto	xlm	467	0	465	alto	recorded:alto	Ninguém mediu os gases antes de abrir o poço; o técnico respirou gás acumulado e caiu desacordado no fundo.
+2026-12-05T00:37:01	epi	xlm	515	0	312	epi	recorded:epi	Ninguém mediu os gases antes de abrir o poço; o técnico respirou gás acumulado e caiu desacordado no fundo.
+2026-12-05T00:37:02	medio	xlm	482	0	426	medio	recorded:medio	A operação manobrou um circuito vizinho com a equipe na galeria; o circuito bloqueado não foi afetado.
+2026-12-05T00:37:03	bloqueio	xlm	505	0	377	bloqueio	recorded:bloqueio	A operação manobrou um circuito vizinho com a equipe na galeria; o circuito bloqueado não foi afetado.
+2026-12-05T00:37:03	baixo	xlm	514	0	493	baixo	recorded:baixo	Atividade rotineira no tubo de sucção com bloqueio, vigia e plano de resgate em ordem; ninguém se machucou.
+2026-12-05T00:37:04	resgate	xlm	476	0	286	resgate	recorded:resgate	Atividade rotineira no tubo de sucção com bloqueio, vigia e plano de resgate em ordem; ninguém se machucou.
+2026-12-05T00:37:05	alto	memory:auto	184	2	772	alto	recorded:alto	O trabalhador passou mal dentro do tanque e o resgate demorou porque não havia guincho nem maca no local.
+2026-12-05T00:37:06	resgate	memory:auto	163	2	777	resgate	recorded:resgate	O trabalhador passou mal dentro do tanque e o resgate demorou porque não havia guincho nem maca no local.
+2026-12-05T00:37:06	alto	xlm	491	0	504	alto	recorded:alto	O trabalhador estava sem protetor auricular e sem óculos; o supervisor só liberou a descida depois que ele pegou os EPIs.
+2026-12-05T00:37:07	epi	xlm	517	0	493	epi	recorded:epi	O trabalhador estava sem protetor auricular e sem óculos; o supervisor só liberou a descida depois que ele pegou os EPIs.
+2026-12-05T00:37:08	alto	memory:verified	477	1	641	alto	recorded:alto	Trabalhador sem treinamento de espaço confinado mexeu no equipamento errado dentro da câmara e sofreu queimaduras.
+2026-12-05T00:37:09	bloqueio	xlm	484	1	609	bloqueio	recorded:bloqueio	Trabalhador sem treinamento de espaço confinado mexeu no equipamento errado dentro da câmara e sofreu queimaduras.
+2026-12-05T00:37:09	medio	memory:auto	153	2	834	medio	recorded:medio	O cinto de resgate não tinha argola para o guincho e ninguém percebeu durante o trabalho na galeria.
+2026-12-05T00:37:10	resgate	memory:auto	159	2	784	resgate	recorded:resgate	O cinto de resgate não tinha argola para o guincho e ninguém percebeu durante o trabalho na galeria.
+2026-12-05T00:37:11	baixo	memory:verified	512	1	591	baixo	recorded:baixo	A chave estava sem cadeado no painel; o eletricista colocou o cadeado e a etiqueta antes de liberar a entrada.
+2026-12-05T00:37:12	bloqueio	memory:auto	161	2	802	bloqueio	recorded:bloqueio	A chave estava sem cadeado no painel; o eletricista colocou o cadeado e a etiqueta antes de liberar a entrada.
+2026-12-05T00:37:12	baixo	memory:auto	175	2	780	baixo	recorded:baixo	Troca de isoladores na câmara subterrânea com a permissão de entrada completa e nenhum desvio encontrado.
+2026-12-05T00:37:13	nenhuma	memory:auto	159	2	750	nenhuma	recorded:nenhuma	Troca de isoladores na câmara subterrânea com a permissão de entrada completa e nenhum desvio encontrado.
+2026-12-05T00:37:14	alto	memory:verified	570	1	727	alto	recorded:alto	O vigia saiu para tomar café e o trabalhador que passou mal dentro da caixa subterrânea ficou sem socorro.
+2026-12-05T00:37:15	vigia	memory:verified	482	1	687	vigia	recorded:vigia	O vigia saiu para tomar café e o trabalhador que passou mal dentro da caixa subterrânea ficou sem socorro.
+2026-12-05T00:37:16	medio	memory:verified	515	1	740	medio	recorded:medio	O bloqueio da comporta foi feito, mas a etiqueta estava com o nome de outra equipe durante todo o trabalho.
+2026-12-05T00:37:16	bloqueio	memory:verified	450	1	739	bloqueio	recorded:bloqueio	O bloqueio da comporta foi feito, mas a etiqueta estava com o nome de outra equipe durante todo o trabalho.
+2026-12-05T00:37:17	medio	xlm	495	0	531	medio	recorded:medio	Sem vigia na boca do duto, ninguém percebeu que o técnico tinha parado de responder pelo rádio até ele ser achado caído.
+2026-12-05T00:37:18	vigia	xlm	524	0	405	vigia	recorded:vigia	Sem vigia na boca do duto, ninguém percebeu que o técnico tinha parado de responder pelo rádio até ele ser achado caído.
+2026-12-05T00:37:19	alto	memory:auto	156	2	772	alto	recorded:alto	Entraram no tubo de sucção sem nova medição de gases e um vazamento fez dois técnicos passarem mal.
+2026-12-05T00:37:19	gases	memory:verified	464	1	617	gases	recorded:gases	Entraram no tubo de sucção sem nova medição de gases e um vazamento fez dois técnicos passarem mal.
+2026-12-05T00:37:20	baixo	xlm	492	0	476	baixo	recorded:baixo	O capacete de um eletricista estava com a validade vencida e foi usado assim durante toda a inspeção da galeria.
+2026-12-05T00:37:24	epi	xlm	3325	0	429	epi	recorded:epi	O capacete de um eletricista estava com a validade vencida e foi usado assim durante toda a inspeção da galeria.
+2026-12-05T00:37:25	alto	memory:verified	539	1	672	alto	recorded:alto	O detector apitou por oxigênio baixo dentro da câmara e o trabalhador saiu com falta de ar e confuso.
+2026-12-05T00:37:25	gases	memory:verified	493	1	655	gases	recorded:gases	O detector apitou por oxigênio baixo dentro da câmara e o trabalhador saiu com falta de ar e confuso.
+2026-12-05T00:37:26	alto	xlm	544	0	536	alto	recorded:alto	Sem bloqueio, a bomba de drenagem ligou sozinha com o técnico dentro do reservatório e puxou a perna dele.
+2026-12-05T00:37:27	bloqueio	xlm	526	0	424	bloqueio	recorded:bloqueio	Sem bloqueio, a bomba de drenagem ligou sozinha com o técnico dentro do reservatório e puxou a perna dele.
+2026-12-05T00:37:28	medio	memory:verified	452	1	681	medio	recorded:medio	O vigia ainda não tinha chegado ao local; a equipe aguardou do lado de fora até ele assumir o posto.
+2026-12-05T00:37:28	vigia	memory:verified	500	1	815	vigia	recorded:vigia	O vigia ainda não tinha chegado ao local; a equipe aguardou do lado de fora até ele assumir o posto.
+2026-12-05T00:37:29	medio	xlm	510	1	604	medio	recorded:medio	O supervisor não tinha o curso de 40 horas e assinou a permissão mesmo assim; o serviço terminou normalmente.
+2026-12-05T00:37:30	nr33	memory:verified	482	1	867	nr33	recorded:nr33	O supervisor não tinha o curso de 40 horas e assinou a permissão mesmo assim; o serviço terminou normalmente.
+2026-12-05T00:37:31	baixo	memory:auto	147	2	806	baixo	recorded:baixo	Vistoria da galeria feita de acordo com a PET, monitoramento de gases ligado o tempo todo e sem ocorrências.
+2026-12-05T00:37:31	nenhuma	xlm	487	0	529	nenhuma	recorded:nenhuma	Vistoria da galeria feita de acordo com a PET, monitoramento de gases ligado o tempo todo e sem ocorrências.
+2026-12-05T00:37:32	baixo	memory:verified	483	1	614	baixo	recorded:baixo	Dois trabalhadores com a reciclagem NR-33 vencida fizeram a limpeza da câmara e não houve ocorrências.
+2026-12-05T00:37:33	nr33	xlm	462	0	385	nr33	recorded:nr33	Dois trabalhadores com a reciclagem NR-33 vencida fizeram a limpeza da câmara e não houve ocorrências.
+2026-12-05T00:37:34	medio	memory:auto	151	2	920	medio	recorded:medio	O vigia foi substituído por um colega da operação durante o almoço, sem avisar a equipe que estava no tanque.
+2026-12-05T00:37:34	vigia	xlm	472	0	339	vigia	recorded:vigia	O vigia foi substituído por um colega da operação durante o almoço, sem avisar a equipe que estava no tanque.
+2026-12-05T00:37:35	alto	memory:verified	518	1	557	alto	recorded:alto	Sem plano de resgate, a equipe tentou puxar o colega desacordado pela abertura estreita do duto e ele se feriu mais.
+2026-12-05T00:37:36	resgate	xlm	512	0	436	resgate	recorded:resgate	Sem plano de resgate, a equipe tentou puxar o colega desacordado pela abertura estreita do duto e ele se feriu mais.

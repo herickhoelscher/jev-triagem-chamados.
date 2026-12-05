@@ -1,0 +1,53 @@
+# Caso 11 - Fila assíncrona em um worker: quatro jobs pesados no worker1.
+# Cada fluxo envia duas matrizes 192x192. Valores pequenos viajam compactados (8 bits),
+# mesmo assim o pedido passa de 64 KiB, o limite do caminho síncrono,
+# então o cliente submete como job, consulta o estado e busca o resultado.
+# Os fluxos são independentes; o worker1 enfileira e executa um de cada vez.
+# 'p' é bidiagonal inferior (diagonal e subdiagonal = 1): cada passo soma colunas vizinhas.
+# Com valores iniciais < 100 e 6 passos, cada elemento fica abaixo de 100 * 2^6, longe do limite de int32.
+#   . ~/.config/maned/bark.env && maned-run 11_fila_async_worker1.mnd --verify
+
+mnd::quantmax=1000;
+mnd::quantmin=-1000;
+mnd::quantres=0;
+
+in::a1 = 192 192 random;
+in::a2 = 192 192 random;
+in::a3 = 192 192 random;
+in::a4 = 192 192 random;
+in::p  = 192 1 0 1 band;
+
+device::worker1 {
+    host = "10.0.0.21";
+    port = 4780;
+    user = "maned";
+    pass = env("MANED_WORKER1_PASS");
+}
+
+calc::lambda_flow job1(a1, p) @device(worker1) {
+    repeat(6):
+      a1 p matmul a1 =
+    end
+    a1 tensor_sum s1 =
+} return s1;
+
+calc::lambda_flow job2(a2, p) @device(worker1) {
+    repeat(6):
+      a2 p matmul a2 =
+    end
+    a2 tensor_sum s2 =
+} return s2;
+
+calc::lambda_flow job3(a3, p) @device(worker1) {
+    repeat(6):
+      a3 p matmul a3 =
+    end
+    a3 tensor_sum s3 =
+} return s3;
+
+calc::lambda_flow job4(a4, p) @device(worker1) {
+    repeat(6):
+      a4 p matmul a4 =
+    end
+    a4 tensor_sum s4 =
+} return s4;

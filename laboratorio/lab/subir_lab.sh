@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Sobe o laboratorio Maned: rede local (br0 + DHCP) e os workers Bark rex e bob em QEMU.
+# Sobe o laboratorio Maned: rede local (br0 + DHCP) e os workers Bark worker1 e worker2 em QEMU.
 # Opcional: XLM=1 sobe tambem o worker XLM-R (maned-xlm-usb.img), que precisa de 8 GB de RAM para ficar pronto.
 #
 # Requisitos (Ubuntu/Debian, como root): qemu-system-x86, iproute2, dnsmasq-base, python3-pil,
 # e na pasta IMGS as imagens oficiais conferidas com SHA256SUMS:
 #   bark-usb.img  (e maned-xlm-usb.img se XLM=1)
-# As senhas dos workers vem de ~/.config/maned/bark.env (MANED_REX_PASS, MANED_BOB_PASS).
+# As senhas dos workers vem de ~/.config/maned/bark.env (MANED_WORKER1_PASS, MANED_WORKER2_PASS).
 #
 #   sudo -E env PATH="$PATH" BARK_ENV="$HOME/.config/maned/bark.env" bash lab/subir_lab.sh
 # Opcoes: XLM=1 (sobe o worker XLM-R), RAM_XLM=8192 (RAM dele em MB; 8192 e o minimo que passa na checagem),
@@ -25,6 +25,9 @@ SMP_XLM=${SMP_XLM:-2}
 if [ -w /dev/kvm ]; then ACEL="-accel kvm -cpu host -global kvm-pit.lost_tick_policy=discard"; else ACEL="-cpu max"; fi
 mkdir -p "$ESTADO"
 . "${BARK_ENV:-$HOME/.config/maned/bark.env}"
+# bark.env de antes da troca de nomes (rex -> worker1, bob -> worker2): aceita as variaveis antigas
+MANED_WORKER1_PASS=${MANED_WORKER1_PASS:-${MANED_REX_PASS:-}}
+MANED_WORKER2_PASS=${MANED_WORKER2_PASS:-${MANED_BOB_PASS:-}}
 
 # 0. Se o laboratorio ja estava no ar, desliga antes de subir de novo.
 bash "$AQUI/parar_lab.sh" >/dev/null 2>&1 || true
@@ -72,8 +75,8 @@ espera_texto() {  # arquivo texto segundos
   for _ in $(seq 1 "$3"); do grep -q -- "$2" "$1" 2>/dev/null && return 0; sleep 1; done
   echo "aviso: '$2' nao apareceu em $1 em $3 s"; return 1
 }
-sobe rex tap0 21 "$IMGS/bark-usb.img" 1024 2
-sobe bob tap1 22 "$IMGS/bark-usb.img" 1024 2
+sobe worker1 tap0 21 "$IMGS/bark-usb.img" 1024 2
+sobe worker2 tap1 22 "$IMGS/bark-usb.img" 1024 2
 if [ "${XLM:-0}" = 1 ]; then
   # o disco do xlm guarda o modelo provisionado; ele e mantido entre uma subida e outra.
   # cache=unsafe: as gravacoes vao para o cache do Linux sem esperar o fsync do disco virtual do WSL,
@@ -84,12 +87,17 @@ if [ "${XLM:-0}" = 1 ]; then
   sobe xlm tap2 23 "$IMGS/maned-xlm-usb.img" "$RAM_XLM" "$SMP_XLM" "${PREALOCA[@]}" \
     -drive file="$ESTADO/xlm-disk.qcow2",if=none,id=d0,cache=unsafe -device ahci,id=ahci0 -device ide-hd,drive=d0,bus=ahci0.0
 fi
+# o painel ao vivo (PAINEL.bat) roda como usuario comum e le os logs seriais: a senha aparece neles so como ****
+chmod -f a+r "$ESTADO"/*-serial.log || true
 
 # 4. Primeiro boot em modo setup: alias, usuario e senha, digitados no teclado de cada VM.
-espera_texto "$ESTADO/rex-serial.log" "alias \[" 120 || true
-python3 "$AQUI/digitar_na_vm.py" /tmp/rex.mon rex maned "$MANED_REX_PASS"
-espera_texto "$ESTADO/bob-serial.log" "alias \[" 120 || true
-python3 "$AQUI/digitar_na_vm.py" /tmp/bob.mon bob maned "$MANED_BOB_PASS"
+espera_texto "$ESTADO/worker1-serial.log" "alias \[" 120 || true
+python3 "$AQUI/digitar_na_vm.py" /tmp/worker1.mon worker1 maned "$MANED_WORKER1_PASS"
+espera_texto "$ESTADO/worker2-serial.log" "alias \[" 120 || true
+python3 "$AQUI/digitar_na_vm.py" /tmp/worker2.mon worker2 maned "$MANED_WORKER2_PASS"
+# o painel ao vivo (PAINEL.bat, usuario comum) tira a foto da tela de cada VM pelo monitor do QEMU
+dono=$(stat -c %u "${BARK_ENV:-$HOME/.config/maned/bark.env}" 2>/dev/null || echo 0)
+chown -f "$dono" /tmp/worker1.mon /tmp/worker2.mon /tmp/xlm.mon || true
 
 # 5. Espera o DHCP e confere pela rede.
 for ip in 10.0.0.21 10.0.0.22; do

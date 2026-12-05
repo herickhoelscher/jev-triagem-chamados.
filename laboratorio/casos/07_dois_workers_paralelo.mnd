@@ -1,6 +1,6 @@
 # Caso 07 - Duas máquinas trabalhando ao mesmo tempo.
-# 'job_rex' e 'job_bob' não dependem um do outro: o controlador envia os dois em paralelo.
-# O rex é endereçado por IP; o bob é encontrado por descoberta (broadcast UDP 4781),
+# 'job_worker1' e 'job_worker2' não dependem um do outro: o controlador envia os dois em paralelo.
+# O worker1 é endereçado por IP; o worker2 é encontrado por descoberta (broadcast UDP 4781),
 # pelo alias que ele mesmo anuncia.
 #   . ~/.config/maned/bark.env && maned-run 07_dois_workers_paralelo.mnd --verify
 
@@ -13,23 +13,23 @@ in::b = [[5,6],[7,8]];
 in::c = [[2,0],[0,2]];
 in::d = [[1,1],[1,1]];
 
-device::rex {
+device::worker1 {
     host = "10.0.0.21";
     port = 4780;
     user = "maned";
-    pass = env("MANED_REX_PASS");
+    pass = env("MANED_WORKER1_PASS");
 }
 
-device::bob {
+device::worker2 {
     discover = true;
     user = "maned";
-    pass = env("MANED_BOB_PASS");
+    pass = env("MANED_WORKER2_PASS");
 }
 
-calc::lambda_flow job_rex(a, b) @device(rex) {
-    a b matmul saida_rex =
-} return saida_rex;
+calc::lambda_flow job_worker1(a, b) @device(worker1) {
+    a b matmul saida_worker1 =
+} return saida_worker1;
 
-calc::lambda_flow job_bob(c, d) @device(bob) {
-    c d matmul saida_bob =
-} return saida_bob;
+calc::lambda_flow job_worker2(c, d) @device(worker2) {
+    c d matmul saida_worker2 =
+} return saida_worker2;

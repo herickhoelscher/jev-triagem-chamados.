@@ -21,29 +21,29 @@ caso() {  # arquivo, texto esperado na saida, argumentos do maned-run
 caso 01_ola_maned.mnd              "escala_depois_soma : scalar = 14"
 caso 02_camada_neural.mnd          "resultado : [2x2] = [6, 8, 10, 0]"
 caso 03_bark_vm_local.mnd          "verify: PASS" --verify
-caso 04_offload_rex.mnd            "verify: PASS" --verify
-caso 05_pipeline_rex.mnd           "resultado : [2x2] = [19, 0, 22, 50]" --verify
+caso 04_offload_worker1.mnd            "verify: PASS" --verify
+caso 05_pipeline_worker1.mnd           "resultado : [2x2] = [19, 0, 22, 50]" --verify
 caso 06_remoto_para_local.mnd      "total : [1] = [134]" --verify
 caso 07_dois_workers_paralelo.mnd  "verify: PASS" --verify
 caso 08_pipeline_entre_workers.mnd "resultado : [2x2] = [19, 22, 0, 50]" --verify
-caso 09_markov_bob.mnd             "estado_5 : [1x3] = [110, 100, 110]" --verify
+caso 09_markov_worker2.mnd             "estado_5 : [1x3] = [110, 100, 110]" --verify
 caso 10_ml_sweep_dois_workers.mnd  "verify: PASS" --verify
-caso 11_fila_async_rex.mnd         "verify: PASS" --verify
+caso 11_fila_async_worker1.mnd         "verify: PASS" --verify
 
-# Caso 12: a mesma camada neural como API HTTP, calculada no bob.
-out="$SAIDAS/12_api_camada_bob.txt"
-maned-serve 12_api_camada_bob.mnd --port 8080 > /dev/null 2>&1 & srv=$!
+# Caso 12: a mesma camada neural como API HTTP, calculada no worker2.
+out="$SAIDAS/12_api_camada_worker2.txt"
+maned-serve 12_api_camada_worker2.mnd --port 8080 > /dev/null 2>&1 & srv=$!
 sleep 2
 printf '1,0\n0,3\n' > entrada.csv
 {
-  echo '$ maned-serve 12_api_camada_bob.mnd --port 8080'
+  echo '$ maned-serve 12_api_camada_worker2.mnd --port 8080'
   echo; echo '$ curl -s localhost:8080/health'; curl -s localhost:8080/health; echo
   echo; echo "\$ curl -s -X POST localhost:8080/run.json -d '{}'"; curl -s -X POST localhost:8080/run.json -d '{}'; echo
   echo; echo "\$ curl -s -X POST localhost:8080/run.json -d '{\"x\": [[1,1],[2,0]]}'"; curl -s -X POST localhost:8080/run.json -d '{"x": [[1,1],[2,0]]}'; echo
   echo; echo '$ curl -s -X POST localhost:8080/run -F x=@entrada.csv'; curl -s -X POST localhost:8080/run -F x=@entrada.csv
 } > "$out"
 kill $srv 2>/dev/null; rm -f entrada.csv resultado.csv
-if grep -qF '"resultado":[[8,10],[6,0]]' "$out"; then echo "ok    12_api_camada_bob.mnd"; else echo "FALHA 12_api_camada_bob.mnd"; falhas=1; fi
+if grep -qF '"resultado":[[8,10],[6,0]]' "$out"; then echo "ok    12_api_camada_worker2.mnd"; else echo "FALHA 12_api_camada_worker2.mnd"; falhas=1; fi
 
 # Caso 13: o tutorial PCA da pasta, conferido contra as respostas do numpy.
 out="$SAIDAS/13_pca_check.txt"

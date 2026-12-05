@@ -1,0 +1,62 @@
+==== pergunta risco: baixo, medio, alto
+as 3 primeiras de cada       treino  54.0%  variantes  54.8%  ineditos  59.5%  (9 descricoes)
+todas as candidatas          treino  57.1%  variantes  64.3%  ineditos  57.1%  (30 descricoes)
+selecao gulosa               treino  65.9%  variantes  64.3%  ineditos  64.3%  (10 descricoes)
+  baixo
+     Risco baixo: ninguém ficou exposto, a entrada foi adiada ou liberada só depois da correção.
+     Todas as etapas da PET foram cumpridas e a atividade terminou sem ocorrências.
+     Tudo conferido, sem desvios e sem incidentes.
+     O supervisor barrou a entrada até resolver a pendência.
+  medio
+     Problema percebido depois que a equipe já estava dentro, sem incidentes.
+     Uma etapa falhou durante o serviço, mas ninguém se feriu nem passou mal.
+     Algo ficou fora do padrão por um tempo durante o trabalho, sem consequência.
+  alto
+     Situação grave com o trabalhador dentro: gás perigoso, energia ligada, queda ou ninguém para socorrer.
+     O trabalhador passou mal, desmaiou ou precisou ser retirado às pressas.
+     O perigo atingiu o trabalhador dentro do espaço confinado.
+prototipo + 1 descricao      treino  87.3%  variantes  83.3%  ineditos  76.2%  (o treino entra na media: so os ineditos medem de verdade)
+  confusao nos ineditos, prototipo (linha = verdade, coluna = resposta): ['baixo', 'medio', 'alto']
+  baixo      [9, 3, 2]
+  medio      [4, 10, 0]
+  alto       [0, 1, 13]
+
+==== pergunta etapa: epi, nr33, gases, vigia, bloqueio, resgate, nenhuma
+as 3 primeiras de cada       treino  47.6%  variantes  64.3%  ineditos  61.9%  (21 descricoes)
+todas as candidatas          treino  52.4%  variantes  59.5%  ineditos  71.4%  (70 descricoes)
+selecao gulosa               treino  67.5%  variantes  64.3%  ineditos  61.9%  (17 descricoes)
+  epi
+     Falha no EPI: capacete, cinto paraquedista, luvas, respirador, óculos ou botina faltando ou com defeito.
+     Proteção pessoal do trabalhador: roupa, botina, óculos, protetor e trava-queda.
+  nr33
+     A pessoa não tinha curso nem treinamento para trabalhar em espaço confinado.
+     Trabalhador, vigia ou supervisor sem o treinamento de espaço confinado.
+  gases
+     Falha na medição de gases: atmosfera não medida, detector sem calibração ou sem monitoramento contínuo.
+     O alarme do detector multigás tocou.
+  vigia
+     Falha do vigia: ninguém acompanhando a entrada do lado de fora.
+     O vigia não estava vigiando.
+  bloqueio
+     Falha no bloqueio de energia: circuito, válvula ou comporta sem cadeado e etiqueta.
+     Energia elétrica, hidráulica ou mecânica não bloqueada e religada com gente dentro.
+     Sem cadeado, sem etiqueta, sem teste de ausência de tensão ou sem aterramento.
+  resgate
+     Tripé e guincho de resgate não montados.
+     Falha no plano de resgate: sem tripé, guincho, maca ou equipe de resgate.
+     Plano de resgate ausente, errado ou não testado.
+  nenhuma
+     EPI com foto, curso em dia, gases medidos, vigia, bloqueio e resgate: tudo certo.
+     Nenhuma falha: todas as etapas da PET foram cumpridas.
+     Permissão de entrada completa, tudo conferido e sem desvios.
+prototipo + 1 descricao      treino  92.9%  variantes  92.9%  ineditos  88.1%  (o treino entra na media: so os ineditos medem de verdade)
+  confusao nos ineditos, prototipo (linha = verdade, coluna = resposta): ['epi', 'nr33', 'gases', 'vigia', 'bloqueio', 'resgate', 'nenhuma']
+  epi        [6, 0, 0, 0, 0, 0, 0]
+  nr33       [0, 5, 0, 0, 1, 0, 0]
+  gases      [2, 0, 4, 0, 0, 0, 0]
+  vigia      [0, 0, 0, 6, 0, 0, 0]
+  bloqueio   [0, 0, 0, 0, 6, 0, 0]
+  resgate    [0, 0, 0, 0, 0, 6, 0]
+  nenhuma    [0, 1, 0, 0, 0, 1, 4]
+
+gravado /home/claude/sim/vet/labels_novo.tsv

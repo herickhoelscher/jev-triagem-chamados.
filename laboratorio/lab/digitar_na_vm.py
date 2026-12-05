@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Digita texto no teclado de uma VM QEMU pelo monitor (comando sendkey).
 
-Uso: digitar_na_vm.py /tmp/rex.mon "rex" "maned" "senha"
+Uso: digitar_na_vm.py /tmp/worker1.mon "worker1" "maned" "senha"
 Cada argumento vira uma linha digitada seguida de Enter. Serve para responder
 as tres perguntas do modo setup do Bark (alias, usuario, senha), como faria
 uma pessoa no teclado da maquina.

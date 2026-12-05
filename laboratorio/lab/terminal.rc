@@ -1,0 +1,18 @@
+# Usado pelo TERMINAL.bat: o bash normal, mais o maned-run no PATH e as senhas dos workers carregadas.
+[ -f ~/.bashrc ] && . ~/.bashrc
+export PATH="$HOME/.local/bin:$PATH"
+set -a; . ~/.config/maned/bark.env; set +a
+cat <<'AJUDA'
+
+Terminal dos casos (pasta laboratorio/casos). Olhe as janelas das VMs enquanto roda:
+
+  maned-run 04_offload_worker1.mnd --verify          uma conta vai para o worker1 e volta
+  maned-run 07_dois_workers_paralelo.mnd --verify    worker1 e worker2 ao mesmo tempo
+  maned-run 08_pipeline_entre_workers.mnd --verify   worker1 calcula, o PC repassa, worker2 termina
+  maned-run 10_ml_sweep_dois_workers.mnd --verify    treino dividido entre worker1 e worker2
+  maned-run 11_fila_async_worker1.mnd --verify       4 trabalhos pesados na fila do worker1
+  maned-run devices                                  lista os workers que respondem na rede
+
+"verify: PASS" = o PC refez a mesma conta sozinho e deu igual, bit a bit.
+
+AJUDA

@@ -1,6 +1,0 @@
-escolha: urgente  (p 969‰, tier auto, via memory:known, 157 ms)
-sim/não: yes  (P(sim) 500‰, tier review, via xlm, 406 ms)
-nota:    prioridade 1, esperada 2.00  (tier review, via xlm, 408 ms)
-escolha: urgente  (p 972‰, tier auto, via memory:known, 135 ms)
-sim/não: yes  (P(sim) 500‰, tier review, via xlm, 414 ms)
-nota:    prioridade 1, esperada 2.00  (tier review, via xlm, 436 ms)

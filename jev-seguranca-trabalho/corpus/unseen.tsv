@@ -1,0 +1,42 @@
+pt	baixo	nr33	A capacitação NR-33 do vigia não aparecia no sistema; a entrada esperou a confirmação do RH de que estava válida.
+pt	baixo	nr33	O técnico escalado não tinha o curso de espaço confinado; trocamos por um colega treinado antes de abrir a tampa.
+pt	alto	epi	O técnico entrou no duto sem máscara de proteção e inalou poeira de fibra; teve falta de ar e foi levado ao hospital.
+pt	baixo	nenhuma	Todos os itens da PET conferidos pelo supervisor antes da descida no poço; a inspeção terminou sem problemas.
+pt	medio	gases	A ventilação da galeria ficou desligada uma hora por falta de gerador e os gases continuaram dentro do limite.
+pt	baixo	nenhuma	Reparo no duto concluído seguindo cada etapa da permissão, com fotos de EPI enviadas e certificados em dia.
+pt	medio	gases	A medição de gases da tarde foi pulada no tanque, mas o detector pessoal não acusou nada durante o serviço.
+pt	medio	vigia	O vigia se afastou para atender uma ligação enquanto o técnico estava no poço; voltou em cinco minutos.
+pt	medio	resgate	A equipe de resgate saiu para outra ocorrência no meio da atividade e o poço ficou sem cobertura por uma hora.
+pt	baixo	gases	O detector multigás não ligou na hora; a equipe esperou outro aparelho, mediu a atmosfera e só então entrou no duto.
+pt	medio	epi	Um técnico ficou sem luvas durante parte da limpeza do tanque e lavou as mãos depois; nenhum ferimento.
+pt	medio	resgate	O tripé de resgate foi montado longe da abertura e não serviria numa emergência; o serviço terminou sem problemas.
+pt	alto	epi	Sem trava-queda, o trabalhador perdeu o apoio na escada da caixa espiral e caiu, fraturando o pulso.
+pt	baixo	nenhuma	A equipe entrou no tanque com gases medidos, energia bloqueada, vigia atento e resgate preparado; tudo correu bem.
+pt	alto	bloqueio	O disjuntor não estava bloqueado e foi religado por engano; o eletricista na câmara sofreu um choque elétrico.
+pt	baixo	epi	Na imagem mandada pelo aplicativo o trabalhador aparecia sem capacete; ele se equipou de novo e só desceu depois de outra imagem.
+pt	medio	vigia	Não houve registro de quem entrou e saiu da galeria porque o vigia esqueceu a prancheta.
+pt	alto	nr33	O estagiário sem curso NR-33 desceu no poço sem saber dos riscos, entrou em pânico lá dentro e se feriu tentando sair.
+pt	alto	bloqueio	A válvula de vapor não foi bloqueada e abriu com a equipe dentro do tanque, causando queimaduras.
+pt	baixo	resgate	O plano de resgate da PET era de outra câmara; o supervisor refez o plano antes de liberar a descida.
+pt	alto	gases	Ninguém mediu os gases antes de abrir o poço; o técnico respirou gás acumulado e caiu desacordado no fundo.
+pt	medio	bloqueio	A operação manobrou um circuito vizinho com a equipe na galeria; o circuito bloqueado não foi afetado.
+pt	baixo	nenhuma	Atividade rotineira no tubo de sucção com bloqueio, vigia e plano de resgate em ordem; ninguém se machucou.
+pt	alto	resgate	O trabalhador passou mal dentro do tanque e o resgate demorou porque não havia guincho nem maca no local.
+pt	baixo	epi	O trabalhador estava sem protetor auricular e sem óculos; o supervisor só liberou a descida depois que ele pegou os EPIs.
+pt	alto	nr33	Trabalhador sem treinamento de espaço confinado mexeu no equipamento errado dentro da câmara e sofreu queimaduras.
+pt	medio	resgate	O cinto de resgate não tinha argola para o guincho e ninguém percebeu durante o trabalho na galeria.
+pt	baixo	bloqueio	A chave estava sem cadeado no painel; o eletricista colocou o cadeado e a etiqueta antes de liberar a entrada.
+pt	baixo	nenhuma	Troca de isoladores na câmara subterrânea com a permissão de entrada completa e nenhum desvio encontrado.
+pt	alto	vigia	O vigia saiu para tomar café e o trabalhador que passou mal dentro da caixa subterrânea ficou sem socorro.
+pt	medio	bloqueio	O bloqueio da comporta foi feito, mas a etiqueta estava com o nome de outra equipe durante todo o trabalho.
+pt	alto	vigia	Sem vigia na boca do duto, ninguém percebeu que o técnico tinha parado de responder pelo rádio até ele ser achado caído.
+pt	alto	gases	Entraram no tubo de sucção sem nova medição de gases e um vazamento fez dois técnicos passarem mal.
+pt	medio	epi	O capacete de um eletricista estava com a validade vencida e foi usado assim durante toda a inspeção da galeria.
+pt	alto	gases	O detector apitou por oxigênio baixo dentro da câmara e o trabalhador saiu com falta de ar e confuso.
+pt	alto	bloqueio	Sem bloqueio, a bomba de drenagem ligou sozinha com o técnico dentro do reservatório e puxou a perna dele.
+pt	baixo	vigia	O vigia ainda não tinha chegado ao local; a equipe aguardou do lado de fora até ele assumir o posto.
+pt	medio	nr33	O supervisor não tinha o curso de 40 horas e assinou a permissão mesmo assim; o serviço terminou normalmente.
+pt	baixo	nenhuma	Vistoria da galeria feita de acordo com a PET, monitoramento de gases ligado o tempo todo e sem ocorrências.
+pt	medio	nr33	Dois trabalhadores com a reciclagem NR-33 vencida fizeram a limpeza da câmara e não houve ocorrências.
+pt	medio	vigia	O vigia foi substituído por um colega da operação durante o almoço, sem avisar a equipe que estava no tanque.
+pt	alto	resgate	Sem plano de resgate, a equipe tentou puxar o colega desacordado pela abertura estreita do duto e ele se feriu mais.

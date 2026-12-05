@@ -1,0 +1,20 @@
+baixo	Risco baixo: ninguém ficou exposto, a entrada foi adiada ou liberada só depois da correção.
+baixo	@exemplos
+medio	Problema percebido depois que a equipe já estava dentro, sem incidentes.
+medio	@exemplos
+alto	Situação grave com o trabalhador dentro: gás perigoso, energia ligada, queda ou ninguém para socorrer.
+alto	@exemplos
+epi	Falha no EPI: capacete, cinto paraquedista, luvas, respirador, óculos ou botina faltando ou com defeito.
+epi	@exemplos
+nr33	A pessoa não tinha curso nem treinamento para trabalhar em espaço confinado.
+nr33	@exemplos
+gases	Falha na medição de gases: atmosfera não medida, detector sem calibração ou sem monitoramento contínuo.
+gases	@exemplos
+vigia	Falha do vigia: ninguém acompanhando a entrada do lado de fora.
+vigia	@exemplos
+bloqueio	Falha no bloqueio de energia: circuito, válvula ou comporta sem cadeado e etiqueta.
+bloqueio	@exemplos
+resgate	Tripé e guincho de resgate não montados.
+resgate	@exemplos
+nenhuma	EPI com foto, curso em dia, gases medidos, vigia, bloqueio e resgate: tudo certo.
+nenhuma	@exemplos
